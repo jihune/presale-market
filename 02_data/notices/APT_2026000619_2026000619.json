@@ -1,0 +1,28 @@
+{
+ "read": true,
+ "fetch_error": "",
+ "box": {
+  "주택유형": "민영",
+  "해당지역": "경기도 용인시 거주자",
+  "기타지역": "서울특별시, 인천광역시, 경기도 거주자",
+  "규제지역여부": "비규제지역",
+  "재당첨제한": "없음",
+  "전매제한": "6개월(수도권 자연보전권역)",
+  "거주의무기간": "없음",
+  "분양가상한제": "미적용",
+  "택지유형": "민간택지"
+ },
+ "resale_months": 6,
+ "resale_fallback_months": 6,
+ "residence_months": 0,
+ "movein_months": 45,
+ "deposit": 0.05,
+ "deposit_found": [
+  "5"
+ ],
+ "mid_interest": "이자후불",
+ "mid_loan": true,
+ "regulated": false,
+ "region_text": "경기도 용인시 거주자  서울특별시, 인천광역시, 경기도 거주자",
+ "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7"
+}
