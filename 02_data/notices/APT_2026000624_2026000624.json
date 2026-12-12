@@ -1,0 +1,25 @@
+{
+ "read": true,
+ "fetch_error": "",
+ "box": {
+  "재당첨제한": "없음",
+  "전매제한": "6개월",
+  "거주의무기간": "없음",
+  "분양가상한제": "미적용",
+  "택지유형": "민간택지"
+ },
+ "resale_months": 6,
+ "resale_fallback_months": 6,
+ "residence_months": 0,
+ "movein_months": 31,
+ "deposit": 0.05,
+ "deposit_found": [
+  "10",
+  "5"
+ ],
+ "mid_interest": "무이자",
+ "mid_loan": true,
+ "regulated": false,
+ "region_text": "",
+ "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000624&pblancNo=2026000624&atchmnflSeqNo=2050460&atchmnflSn=3"
+}
