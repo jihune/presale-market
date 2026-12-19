@@ -1,0 +1,29 @@
+{
+ "read": true,
+ "fetch_error": "",
+ "box": {
+  "주택유형": "민영",
+  "해당지역": "경기도 양주시 거주자",
+  "기타지역": "서울특별시, 인천광역시, 경기도 거주자",
+  "규제지역여부": "비규제지역",
+  "전매제한": "당첨자발표일(2027.01.06.)부터 6개월(수도권 성장관리권역)",
+  "재당첨제한": "없음",
+  "거주의무기간": "없음",
+  "분양가상한제": "미적용",
+  "택지유형": "민간택지"
+ },
+ "resale_months": null,
+ "resale_fallback_months": 6,
+ "residence_months": 0,
+ "movein_months": 27,
+ "deposit": 0.05,
+ "deposit_found": [
+  "10",
+  "5"
+ ],
+ "mid_interest": "이자후불",
+ "mid_loan": true,
+ "regulated": false,
+ "region_text": "경기도 양주시 거주자  서울특별시, 인천광역시, 경기도 거주자",
+ "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2"
+}

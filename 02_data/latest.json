@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "generated_at": "2026-12-18T00:05:35+00:00",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T00:19:40+00:00",
+ "today": "2026-12-19",
  "lookback_days": 14,
  "market_method": "v2c: 분양가 × (1 + 예상 웃돈). 예상 웃돈의 로그 = 0.0287 + 0.098 × log(v1 주변 시세 ÷ 분양가, −0.5 ~ 0.3에서 자름)이고 주변 시세가 없으면 0.0131. 계수는 영남 2023-01-01 ~ 2025-06-30 공고의 공고 뒤 6 ~ 18개월 분양권 거래로 맞췄다. 같은 단지 거래가 있으면 v1",
  "market_error": {
@@ -30,6 +30,1954 @@
   ]
  },
  "notices": [
+  {
+   "key": "APT:2026000648:2026000648",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "한국토지주택공사 경기남부지역본부",
+    "CNSTRCT_ENTRPS_NM": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
+    "CNTRCT_CNCLS_BGNDE": "2027-04-06",
+    "CNTRCT_CNCLS_ENDDE": "2027-04-09",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-28",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-28",
+    "GNRL_RNK1_ETC_GG_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_RCPTDE": "2026-12-28",
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_RCPTDE": "2026-12-30",
+    "HMPG_ADRES": "https://apply.lh.or.kr",
+    "HOUSE_DTL_SECD": "03",
+    "HOUSE_DTL_SECD_NM": "국민",
+    "HOUSE_MANAGE_NO": "2026000648",
+    "HOUSE_NM": "수원당수지구 B-3블록 공공분양주택",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+    "HSSPLY_ZIP": "16379",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "Y",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "202907",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": null,
+    "PARCPRC_ULS_AT": "Y",
+    "PBLANC_NO": "2026000648",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+    "PRZWNER_PRESNATN_DE": "2027-01-14",
+    "PUBLIC_HOUSE_EARTH_AT": "Y",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "Y",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": null,
+    "SPSPLY_RCEPT_ENDDE": null,
+    "SUBSCRPT_AREA_CODE": "410",
+    "SUBSCRPT_AREA_CODE_NM": "경기",
+    "TOT_SUPLY_HSHLDCO": 394
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 2,
+     "HOUSE_MANAGE_NO": "2026000648",
+     "HOUSE_TY": "059.0000A",
+     "INSTT_RECOMEND_HSHLDCO": 21,
+     "LFE_FRST_HSHLDCO": 22,
+     "LTTOT_TOP_AMOUNT": "50801",
+     "MNYCH_HSHLDCO": 15,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 30,
+     "NWWDS_HSHLDCO": 15,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 4,
+     "PBLANC_NO": "2026000648",
+     "SPSPLY_HSHLDCO": 109,
+     "SUPLY_AR": "82.6980",
+     "SUPLY_HSHLDCO": 37,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 2,
+     "HOUSE_MANAGE_NO": "2026000648",
+     "HOUSE_TY": "074.0000A",
+     "INSTT_RECOMEND_HSHLDCO": 22,
+     "LFE_FRST_HSHLDCO": 22,
+     "LTTOT_TOP_AMOUNT": "61976",
+     "MNYCH_HSHLDCO": 16,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 30,
+     "NWWDS_HSHLDCO": 16,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 4,
+     "PBLANC_NO": "2026000648",
+     "SPSPLY_HSHLDCO": 112,
+     "SUPLY_AR": "103.3381",
+     "SUPLY_HSHLDCO": 38,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 1,
+     "HOUSE_MANAGE_NO": "2026000648",
+     "HOUSE_TY": "084.0000A",
+     "INSTT_RECOMEND_HSHLDCO": 15,
+     "LFE_FRST_HSHLDCO": 15,
+     "LTTOT_TOP_AMOUNT": "72515",
+     "MNYCH_HSHLDCO": 10,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 20,
+     "NWWDS_HSHLDCO": 10,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 3,
+     "PBLANC_NO": "2026000648",
+     "SPSPLY_HSHLDCO": 74,
+     "SUPLY_AR": "116.8775",
+     "SUPLY_HSHLDCO": 24,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "경기도",
+   "sigungu": "수원시 권선구",
+   "umd": "",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "059.0000A",
+     "area": 59.0,
+     "price": 50801,
+     "cmp": {
+      "method": "v2c",
+      "per": 912.5417834645747,
+      "market": 53840,
+      "gain": 3039,
+      "rate": 0.059821657053995,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
+      "range": [
+       49950,
+       55568
+      ],
+      "gap": 0.3,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 82084,
+       "rate": 0.6157949646660499
+      },
+      "trend": 0.09893843448831996
+     },
+     "gen": 37,
+     "total": 146,
+     "first": 22,
+     "supply": 82.698,
+     "jeonse": {
+      "deposit": 42297,
+      "n": 44,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "074.0000A",
+     "area": 74.0,
+     "price": 61976,
+     "cmp": {
+      "method": "v2c",
+      "per": 887.6143863809949,
+      "market": 65683,
+      "gain": 3707,
+      "rate": 0.05981347618432942,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
+      "range": [
+       60937,
+       67792
+      ],
+      "gap": 0.3,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 93728,
+       "rate": 0.5123273525235575
+      },
+      "trend": 0.09879015234671851
+     },
+     "gen": 38,
+     "total": 150,
+     "first": 22,
+     "supply": 103.3381,
+     "jeonse": {
+      "deposit": 46448,
+      "n": 21,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.0000A",
+     "area": 84.0,
+     "price": 72515,
+     "cmp": {
+      "method": "v2c",
+      "per": 914.8405336846998,
+      "market": 76847,
+      "gain": 4332,
+      "rate": 0.05973936426946149,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
+      "range": [
+       71294,
+       79314
+      ],
+      "gap": 0.29916176336660655,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 97803,
+       "rate": 0.3487278494104668
+      },
+      "trend": 0.07362487362615999
+     },
+     "gen": 24,
+     "total": 98,
+     "first": 15,
+     "supply": 116.8775,
+     "jeonse": {
+      "deposit": 50695,
+      "n": 60,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": false,
+    "fetch_error": "청약홈 공고: 상세 화면에 공고문 첨부 주소가 없다",
+    "box": {},
+    "resale_months": null,
+    "resale_fallback_months": 36,
+    "residence_months": null,
+    "movein_months": 30,
+    "deposit": null,
+    "deposit_found": [],
+    "mid_interest": null,
+    "mid_loan": false,
+    "regulated": false,
+    "region_text": "",
+    "pdf_url": ""
+   }
+  },
+  {
+   "key": "APT:2026000642:2026000642",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "주식회사 신영피에프브이제3호",
+    "CNSTRCT_ENTRPS_NM": "대방산업개발 주식회사",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-18",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-20",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://sales.g-well.co.kr/yjdg/",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000642",
+    "HOUSE_NM": "지웰 엘리움 양주 덕계역(2회차)",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+    "HSSPLY_ZIP": "11460",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "202904",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "문화일보",
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000642",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+    "PRZWNER_PRESNATN_DE": "2027-01-06",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-28",
+    "SUBSCRPT_AREA_CODE": "410",
+    "SUBSCRPT_AREA_CODE_NM": "경기",
+    "TOT_SUPLY_HSHLDCO": 240
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000642",
+     "HOUSE_TY": "049.9922 ",
+     "INSTT_RECOMEND_HSHLDCO": 24,
+     "LFE_FRST_HSHLDCO": 17,
+     "LTTOT_TOP_AMOUNT": "35100",
+     "MNYCH_HSHLDCO": 24,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 24,
+     "NWWDS_HSHLDCO": 36,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 7,
+     "PBLANC_NO": "2026000642",
+     "SPSPLY_HSHLDCO": 132,
+     "SUPLY_AR": "67.9510",
+     "SUPLY_HSHLDCO": 108,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "경기도",
+   "sigungu": "양주시",
+   "umd": "덕계동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "049.9922 ",
+     "area": 49.9922,
+     "price": 35100,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "지웰 엘리움 양주 덕계역",
+        "umd": "덕계동",
+        "jibun": "152",
+        "area": 49.9922,
+        "price": 33280,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-06-08"
+       },
+       {
+        "apt": "지웰 엘리움 양주 덕계역",
+        "umd": "덕계동",
+        "jibun": "152",
+        "area": 49.9922,
+        "price": 32780,
+        "floor": "26",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-05-06"
+       },
+       {
+        "apt": "지웰 엘리움 양주 덕계역",
+        "umd": "덕계동",
+        "jibun": "152",
+        "area": 49.9922,
+        "price": 33280,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-04-08"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       655.702289557171,
+       665.703849800569
+      ],
+      "per": 665.703849800569,
+      "market": 33280,
+      "gain": -1820,
+      "rate": -0.05185185185185185,
+      "months": 12,
+      "trend": null,
+      "method": "v1",
+      "range": [
+       32780,
+       33280
+      ],
+      "comps": [
+       {
+        "apt": "지웰 엘리움 양주 덕계역",
+        "n": 3,
+        "per": 665.7
+       }
+      ]
+     },
+     "gen": 108,
+     "total": 240,
+     "first": 17,
+     "supply": 67.951,
+     "jeonse": {
+      "deposit": 22120,
+      "n": 14,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "주택유형": "민영",
+     "해당지역": "경기도 양주시 거주자",
+     "기타지역": "서울특별시, 인천광역시, 경기도 거주자",
+     "규제지역여부": "비규제지역",
+     "전매제한": "당첨자발표일(2027.01.06.)부터 6개월(수도권 성장관리권역)",
+     "재당첨제한": "없음",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용",
+     "택지유형": "민간택지"
+    },
+    "resale_months": null,
+    "resale_fallback_months": 6,
+    "residence_months": 0,
+    "movein_months": 27,
+    "deposit": 0.05,
+    "deposit_found": [
+     "10",
+     "5"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "경기도 양주시 거주자  서울특별시, 인천광역시, 경기도 거주자",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2"
+   }
+  },
+  {
+   "key": "APT:2026000641:2026000641",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "(주)대경종합건설",
+    "CNSTRCT_ENTRPS_NM": "(주)케이알산업",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-18",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-20",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://엘리프진주.com/",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_NM": "엘리프 진주",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "경상남도 진주시 판문동 242-1 일원",
+    "HSSPLY_ZIP": "52648",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "202911",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "경남일보",
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000641",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+    "PRZWNER_PRESNATN_DE": "2027-01-06",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-28",
+    "SUBSCRPT_AREA_CODE": "621",
+    "SUBSCRPT_AREA_CODE_NM": "경남",
+    "TOT_SUPLY_HSHLDCO": 588
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "084.9773A",
+     "INSTT_RECOMEND_HSHLDCO": 19,
+     "LFE_FRST_HSHLDCO": 13,
+     "LTTOT_TOP_AMOUNT": "55200",
+     "MNYCH_HSHLDCO": 19,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 19,
+     "NWWDS_HSHLDCO": 29,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 6,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 105,
+     "SUPLY_AR": "109.9872",
+     "SUPLY_HSHLDCO": 91,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "084.9077B",
+     "INSTT_RECOMEND_HSHLDCO": 25,
+     "LFE_FRST_HSHLDCO": 18,
+     "LTTOT_TOP_AMOUNT": "53600",
+     "MNYCH_HSHLDCO": 25,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 25,
+     "NWWDS_HSHLDCO": 38,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 8,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 139,
+     "SUPLY_AR": "109.6606",
+     "SUPLY_HSHLDCO": 118,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "084.9584C",
+     "INSTT_RECOMEND_HSHLDCO": 13,
+     "LFE_FRST_HSHLDCO": 9,
+     "LTTOT_TOP_AMOUNT": "55800",
+     "MNYCH_HSHLDCO": 13,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 13,
+     "NWWDS_HSHLDCO": 19,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 4,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 71,
+     "SUPLY_AR": "110.0149",
+     "SUPLY_HSHLDCO": 59,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "093.6377T",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "53200",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "04",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "120.2592",
+     "SUPLY_HSHLDCO": 2,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "098.0993T",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "55700",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "05",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "125.9178",
+     "SUPLY_HSHLDCO": 2,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000641",
+     "HOUSE_TY": "098.0804T",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "56300",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "06",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000641",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "125.9454",
+     "SUPLY_HSHLDCO": 1,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "경상남도",
+   "sigungu": "진주시",
+   "umd": "판문동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "084.9773A",
+     "area": 84.9773,
+     "price": 55200,
+     "cmp": {
+      "method": "v2c",
+      "per": 667.6522852265631,
+      "market": 56735,
+      "gain": 1535,
+      "rate": 0.027807971014492755,
+      "scope": "분양가 × 예상 웃돈 +2.8%(주변 시세 ÷ 분양가 -1%)",
+      "range": [
+       52636,
+       58557
+      ],
+      "gap": -0.012924115812393697,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 54491,
+       "rate": -0.012844202898550724
+      },
+      "trend": null
+     },
+     "gen": 91,
+     "total": 196,
+     "first": 13,
+     "supply": 109.9872,
+     "jeonse": {
+      "deposit": 48993,
+      "n": 17,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.9077B",
+     "area": 84.9077,
+     "price": 53600,
+     "cmp": {
+      "method": "v2c",
+      "per": 650.6522109556873,
+      "market": 55245,
+      "gain": 1645,
+      "rate": 0.030690298507462688,
+      "scope": "분양가 × 예상 웃돈 +3.1%(주변 시세 ÷ 분양가 +2%)",
+      "range": [
+       51254,
+       57019
+      ],
+      "gap": 0.015670391533653023,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 54447,
+       "rate": 0.015802238805970148
+      },
+      "trend": null
+     },
+     "gen": 118,
+     "total": 257,
+     "first": 18,
+     "supply": 109.6606,
+     "jeonse": {
+      "deposit": 48953,
+      "n": 17,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.9584C",
+     "area": 84.9584,
+     "price": 55800,
+     "cmp": {
+      "method": "v2c",
+      "per": 674.3299906604566,
+      "market": 57290,
+      "gain": 1490,
+      "rate": 0.026702508960573478,
+      "scope": "분양가 × 예상 웃돈 +2.7%(주변 시세 ÷ 분양가 -2%)",
+      "range": [
+       53150,
+       59129
+      ],
+      "gap": -0.023957468992255412,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 54479,
+       "rate": -0.023673835125448028
+      },
+      "trend": null
+     },
+     "gen": 59,
+     "total": 130,
+     "first": 9,
+     "supply": 110.0149,
+     "jeonse": {
+      "deposit": 48982,
+      "n": 17,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "093.6377T",
+     "area": 93.6377,
+     "price": 53200,
+     "cmp": {
+      "method": "v2c",
+      "per": 591.9713907322811,
+      "market": 55431,
+      "gain": 2231,
+      "rate": 0.04193609022556391,
+      "scope": "분양가 × 예상 웃돈 +4.2%(주변 시세 ÷ 분양가 +13%)",
+      "range": [
+       51426,
+       57210
+      ],
+      "gap": 0.12630318458057713,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 60362,
+       "rate": 0.13462406015037595
+      },
+      "trend": null
+     },
+     "gen": 2,
+     "total": 2,
+     "first": 0,
+     "supply": 120.2592,
+     "jeonse": {
+      "deposit": 53986,
+      "n": 17,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "098.0993T",
+     "area": 98.0993,
+     "price": 55700,
+     "cmp": {
+      "method": "v2c",
+      "per": 591.3318474184547,
+      "market": 58009,
+      "gain": 2309,
+      "rate": 0.04145421903052065,
+      "scope": "분양가 × 예상 웃돈 +4.1%(주변 시세 ÷ 분양가 +13%)",
+      "range": [
+       53818,
+       59872
+      ],
+      "gap": 0.12165475950710437,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
+       "market": 62906,
+       "rate": 0.12937163375224417
+      },
+      "trend": null
+     },
+     "gen": 2,
+     "total": 2,
+     "first": 0,
+     "supply": 125.9178,
+     "jeonse": null
+    },
+    {
+     "ty": "098.0804T",
+     "area": 98.0804,
+     "price": 56300,
+     "cmp": {
+      "method": "v2c",
+      "per": 597.1781856850612,
+      "market": 58571,
+      "gain": 2271,
+      "rate": 0.04033747779751332,
+      "scope": "분양가 × 예상 웃돈 +4.0%(주변 시세 ÷ 분양가 +12%)",
+      "range": [
+       54339,
+       60452
+      ],
+      "gap": 0.11074769080779275,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
+       "market": 62893,
+       "rate": 0.11710479573712256
+      },
+      "trend": null
+     },
+     "gen": 1,
+     "total": 1,
+     "first": 0,
+     "supply": 125.9454,
+     "jeonse": null
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "해당지역": "경상남도 진주시 1년 이상 계속 거주자 (2025.12.18. 이전부터 계속 거주자)",
+     "기타지역": "경상남도 진주시 1년 미만 거주자 및 경상남도, 부산광역시, 울산광역시 거주자",
+     "주택유형": "민영",
+     "규제지역여부": "비규제지역",
+     "재당첨제한": "없음",
+     "전매제한": "없음",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용",
+     "택지유형": "민간택지"
+    },
+    "resale_months": 0,
+    "resale_fallback_months": 0,
+    "residence_months": 0,
+    "movein_months": 34,
+    "deposit": 0.1,
+    "deposit_found": [
+     "10"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "경상남도 진주시 1년 이상 계속 거주자 (2025.12.18. 이전부터 계속 거주자)  경상남도 진주시 1년 미만 거주자 및 경상남도, 부산광역시, 울산광역시 거주자",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000641&pblancNo=2026000641&atchmnflSeqNo=2062105&atchmnflSn=2"
+   }
+  },
+  {
+   "key": "APT:2026000628:2026000628",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "신영부동산신탁(주)",
+    "CNSTRCT_ENTRPS_NM": "자이에스앤디(주)",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-18",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-20",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://영종에테르자이르네.com",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_NM": "영종에테르자이르네",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+    "HSSPLY_ZIP": "23256",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "Y",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "202909",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "아시아경제",
+    "PARCPRC_ULS_AT": "Y",
+    "PBLANC_NO": "2026000628",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+    "PRZWNER_PRESNATN_DE": "2027-01-07",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-28",
+    "SUBSCRPT_AREA_CODE": "400",
+    "SUBSCRPT_AREA_CODE_NM": "인천",
+    "TOT_SUPLY_HSHLDCO": 438
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 16,
+     "HOUSE_MANAGE_NO": "2026000628",
+     "HOUSE_TY": "084.7256A",
+     "INSTT_RECOMEND_HSHLDCO": 16,
+     "LFE_FRST_HSHLDCO": 27,
+     "LTTOT_TOP_AMOUNT": "59370",
+     "MNYCH_HSHLDCO": 16,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 15,
+     "NWWDS_HSHLDCO": 24,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 5,
+     "PBLANC_NO": "2026000628",
+     "SPSPLY_HSHLDCO": 119,
+     "SUPLY_AR": "109.1755",
+     "SUPLY_HSHLDCO": 42,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 11,
+     "HOUSE_MANAGE_NO": "2026000628",
+     "HOUSE_TY": "084.9468B",
+     "INSTT_RECOMEND_HSHLDCO": 11,
+     "LFE_FRST_HSHLDCO": 20,
+     "LTTOT_TOP_AMOUNT": "59090",
+     "MNYCH_HSHLDCO": 10,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 12,
+     "NWWDS_HSHLDCO": 17,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 3,
+     "PBLANC_NO": "2026000628",
+     "SPSPLY_HSHLDCO": 84,
+     "SUPLY_AR": "109.1732",
+     "SUPLY_HSHLDCO": 34,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 6,
+     "HOUSE_MANAGE_NO": "2026000628",
+     "HOUSE_TY": "084.7448C",
+     "INSTT_RECOMEND_HSHLDCO": 6,
+     "LFE_FRST_HSHLDCO": 10,
+     "LTTOT_TOP_AMOUNT": "58960",
+     "MNYCH_HSHLDCO": 6,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 6,
+     "NWWDS_HSHLDCO": 9,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
+     "PBLANC_NO": "2026000628",
+     "SPSPLY_HSHLDCO": 45,
+     "SUPLY_AR": "110.1907",
+     "SUPLY_HSHLDCO": 15,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 1,
+     "HOUSE_MANAGE_NO": "2026000628",
+     "HOUSE_TY": "084.8561D",
+     "INSTT_RECOMEND_HSHLDCO": 2,
+     "LFE_FRST_HSHLDCO": 3,
+     "LTTOT_TOP_AMOUNT": "58670",
+     "MNYCH_HSHLDCO": 2,
+     "MODEL_NO": "04",
+     "NWBB_HSHLDCO": 2,
+     "NWWDS_HSHLDCO": 3,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
+     "PBLANC_NO": "2026000628",
+     "SPSPLY_HSHLDCO": 14,
+     "SUPLY_AR": "110.6780",
+     "SUPLY_HSHLDCO": 5,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 8,
+     "HOUSE_MANAGE_NO": "2026000628",
+     "HOUSE_TY": "107.9914A",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "78078",
+     "MNYCH_HSHLDCO": 8,
+     "MODEL_NO": "05",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
+     "PBLANC_NO": "2026000628",
+     "SPSPLY_HSHLDCO": 18,
+     "SUPLY_AR": "138.5104",
+     "SUPLY_HSHLDCO": 62,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "인천광역시",
+   "sigungu": "영종구",
+   "umd": "운남동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "084.7256A",
+     "area": 84.7256,
+     "price": 59370,
+     "cmp": {
+      "method": "v2c",
+      "per": 704.9248372719746,
+      "market": 59725,
+      "gain": 355,
+      "rate": 0.005979450901128516,
+      "scope": "분양가 × 예상 웃돈 +0.6%(주변 시세 ÷ 분양가 -21%)",
+      "range": [
+       55410,
+       61643
+      ],
+      "gap": -0.23199331358837047,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 47078,
+       "rate": -0.20704059289203303
+      },
+      "trend": -0.014161228277901339
+     },
+     "gen": 42,
+     "total": 161,
+     "first": 27,
+     "supply": 109.1755,
+     "jeonse": {
+      "deposit": 31032,
+      "n": 64,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "084.9468B",
+     "area": 84.9468,
+     "price": 59090,
+     "cmp": {
+      "method": "v2c",
+      "per": 700.2765049809678,
+      "market": 59486,
+      "gain": 396,
+      "rate": 0.006701641563716365,
+      "scope": "분양가 × 예상 웃돈 +0.7%(주변 시세 ÷ 분양가 -20%)",
+      "range": [
+       55188,
+       61396
+      ],
+      "gap": -0.2246585916751826,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 47200,
+       "rate": -0.20121848028431208
+      },
+      "trend": -0.014161228277901339
+     },
+     "gen": 34,
+     "total": 118,
+     "first": 20,
+     "supply": 109.1732,
+     "jeonse": {
+      "deposit": 31113,
+      "n": 64,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "084.7448C",
+     "area": 84.7448,
+     "price": 58960,
+     "cmp": {
+      "method": "v2c",
+      "per": 700.3891581447746,
+      "market": 59354,
+      "gain": 394,
+      "rate": 0.006682496607869742,
+      "scope": "분양가 × 예상 웃돈 +0.7%(주변 시세 ÷ 분양가 -20%)",
+      "range": [
+       55066,
+       61260
+      ],
+      "gap": -0.22483692494393961,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 47088,
+       "rate": -0.20135685210312076
+      },
+      "trend": -0.014161228277901339
+     },
+     "gen": 15,
+     "total": 60,
+     "first": 10,
+     "supply": 110.1907,
+     "jeonse": {
+      "deposit": 31039,
+      "n": 64,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "084.8561D",
+     "area": 84.8561,
+     "price": 58670,
+     "cmp": {
+      "method": "v2c",
+      "per": 696.4560834143732,
+      "market": 59099,
+      "gain": 429,
+      "rate": 0.007312084540651099,
+      "scope": "분양가 × 예상 웃돈 +0.7%(주변 시세 ÷ 분양가 -20%)",
+      "range": [
+       54828,
+       60996
+      ],
+      "gap": -0.21859370677709478,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 47150,
+       "rate": -0.1963524799727288
+      },
+      "trend": -0.014161228277901339
+     },
+     "gen": 5,
+     "total": 19,
+     "first": 3,
+     "supply": 110.678,
+     "jeonse": {
+      "deposit": 31079,
+      "n": 64,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "107.9914A",
+     "area": 107.9914,
+     "price": 78078,
+     "cmp": {
+      "method": "v2c",
+      "per": 726.6011051417314,
+      "market": 78467,
+      "gain": 389,
+      "rate": 0.004982197289889597,
+      "scope": "분양가 × 예상 웃돈 +0.5%(주변 시세 ÷ 분양가 -22%)",
+      "range": [
+       72797,
+       80986
+      ],
+      "gap": -0.24218745834796163,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 61284,
+       "rate": -0.21509259970798433
+      },
+      "trend": -0.04999949681128413
+     },
+     "gen": 62,
+     "total": 80,
+     "first": 0,
+     "supply": 138.5104,
+     "jeonse": {
+      "deposit": 41540,
+      "n": 12,
+      "scope": "같은 읍·면·동"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "주택유형": "민영",
+     "해당지역": "인천광역시 거주자",
+     "기타지역": "서울특별시, 경기도 거주자",
+     "규제지역여부": "비규제지역",
+     "전매제한": "3년 *소유권이전등기일까지 (다만, 그 기간이 3년을 초과하는 경우 3년)",
+     "재당첨제한": "10년",
+     "거주의무기간": "없음",
+     "분양가상한제": "적용",
+     "택지유형": "공공택지, 대규모택지"
+    },
+    "resale_months": 36,
+    "resale_fallback_months": 36,
+    "residence_months": 0,
+    "movein_months": 32,
+    "deposit": 0.05,
+    "deposit_found": [
+     "10",
+     "5"
+    ],
+    "mid_interest": null,
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "인천광역시 거주자  서울특별시, 경기도 거주자",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000628&pblancNo=2026000628&atchmnflSeqNo=2050263&atchmnflSn=5"
+   }
+  },
+  {
+   "key": "APT:2026000620:2026000620",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "괴정3구역재건축정비사업조합",
+    "CNSTRCT_ENTRPS_NM": "(주)대우건설",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-18",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-20",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://prugio.com/hb/2026/goejeong/",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000620",
+    "HOUSE_NM": "괴정역 푸르지오 더 센트럴",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "부산광역시 사하구 괴정동 530-13번지 일원",
+    "HSSPLY_ZIP": "49387",
+    "IMPRMN_BSNS_AT": "Y",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "203002",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "문화일보",
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000620",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+    "PRZWNER_PRESNATN_DE": "2027-01-07",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-28",
+    "SUBSCRPT_AREA_CODE": "600",
+    "SUBSCRPT_AREA_CODE_NM": "부산",
+    "TOT_SUPLY_HSHLDCO": 228
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000620",
+     "HOUSE_TY": "059.8566A",
+     "INSTT_RECOMEND_HSHLDCO": 6,
+     "LFE_FRST_HSHLDCO": 5,
+     "LTTOT_TOP_AMOUNT": "56300",
+     "MNYCH_HSHLDCO": 7,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 7,
+     "NWWDS_HSHLDCO": 10,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
+     "PBLANC_NO": "2026000620",
+     "SPSPLY_HSHLDCO": 37,
+     "SUPLY_AR": "81.4651",
+     "SUPLY_HSHLDCO": 31,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000620",
+     "HOUSE_TY": "059.9787B",
+     "INSTT_RECOMEND_HSHLDCO": 16,
+     "LFE_FRST_HSHLDCO": 11,
+     "LTTOT_TOP_AMOUNT": "55300",
+     "MNYCH_HSHLDCO": 16,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 16,
+     "NWWDS_HSHLDCO": 24,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 5,
+     "PBLANC_NO": "2026000620",
+     "SPSPLY_HSHLDCO": 88,
+     "SUPLY_AR": "81.6891",
+     "SUPLY_HSHLDCO": 72,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "부산광역시",
+   "sigungu": "사하구",
+   "umd": "괴정동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "059.8566A",
+     "area": 59.8566,
+     "price": 56300,
+     "cmp": {
+      "method": "v2c",
+      "per": 927.5788212304658,
+      "market": 55522,
+      "gain": -778,
+      "rate": -0.013818827708703374,
+      "scope": "분양가 × 예상 웃돈 -1.4%(주변 시세 ÷ 분양가 -35%)",
+      "range": [
+       51510,
+       57304
+      ],
+      "gap": -0.43490142025494316,
+      "v1": {
+       "scope": "같은 읍·면·동, 5년 이내 단지",
+       "market": 36445,
+       "rate": -0.35266429840142094
+      },
+      "trend": 0.020979020979020824
+     },
+     "gen": 31,
+     "total": 68,
+     "first": 5,
+     "supply": 81.4651,
+     "jeonse": {
+      "deposit": 29031,
+      "n": 5,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "059.9787B",
+     "area": 59.9787,
+     "price": 55300,
+     "cmp": {
+      "method": "v2c",
+      "per": 911.0286745791847,
+      "market": 54642,
+      "gain": -658,
+      "rate": -0.01189873417721519,
+      "scope": "분양가 × 예상 웃돈 -1.2%(주변 시세 ÷ 분양가 -34%)",
+      "range": [
+       50694,
+       56397
+      ],
+      "gap": -0.41494199605619214,
+      "v1": {
+       "scope": "같은 읍·면·동, 5년 이내 단지",
+       "market": 36519,
+       "rate": -0.33962025316455696
+      },
+      "trend": 0.020979020979020824
+     },
+     "gen": 72,
+     "total": 160,
+     "first": 11,
+     "supply": 81.6891,
+     "jeonse": {
+      "deposit": 29090,
+      "n": 5,
+      "scope": "같은 읍·면·동"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "재당첨제한": "없음",
+     "전매제한": "6개월",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용",
+     "택지유형": "민간택지"
+    },
+    "resale_months": 6,
+    "resale_fallback_months": 6,
+    "residence_months": 0,
+    "movein_months": 37,
+    "deposit": 0.05,
+    "deposit_found": [
+     "5"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000620&pblancNo=2026000620&atchmnflSeqNo=2053011&atchmnflSn=5"
+   }
+  },
+  {
+   "key": "APT:2026000616:2026000616",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "주식회사 더시온",
+    "CNSTRCT_ENTRPS_NM": "(주)서해종합건설",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-18",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-20",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-29",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-29",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://www.검단서해그랑블라비에.com",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_NM": "검단 서해그랑블 라비에",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "인천광역시 검단구 왕길동 산136번지 일원",
+    "HSSPLY_ZIP": "23468",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "203010",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "문화일보",
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000616",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+    "PRZWNER_PRESNATN_DE": "2027-01-07",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-30",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-28",
+    "SUBSCRPT_AREA_CODE": "400",
+    "SUBSCRPT_AREA_CODE_NM": "인천",
+    "TOT_SUPLY_HSHLDCO": 620
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000616",
+     "HOUSE_TY": "084.4859A",
+     "INSTT_RECOMEND_HSHLDCO": 22,
+     "LFE_FRST_HSHLDCO": 16,
+     "LTTOT_TOP_AMOUNT": "59980",
+     "MNYCH_HSHLDCO": 22,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 22,
+     "NWWDS_HSHLDCO": 34,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 6,
+     "PBLANC_NO": "2026000616",
+     "SPSPLY_HSHLDCO": 122,
+     "SUPLY_AR": "111.9166",
+     "SUPLY_HSHLDCO": 107,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000616",
+     "HOUSE_TY": "084.9966B",
+     "INSTT_RECOMEND_HSHLDCO": 22,
+     "LFE_FRST_HSHLDCO": 15,
+     "LTTOT_TOP_AMOUNT": "59180",
+     "MNYCH_HSHLDCO": 22,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 22,
+     "NWWDS_HSHLDCO": 33,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 6,
+     "PBLANC_NO": "2026000616",
+     "SPSPLY_HSHLDCO": 120,
+     "SUPLY_AR": "112.2394",
+     "SUPLY_HSHLDCO": 104,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000616",
+     "HOUSE_TY": "084.8261C",
+     "INSTT_RECOMEND_HSHLDCO": 16,
+     "LFE_FRST_HSHLDCO": 11,
+     "LTTOT_TOP_AMOUNT": "59940",
+     "MNYCH_HSHLDCO": 16,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 16,
+     "NWWDS_HSHLDCO": 25,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 5,
+     "PBLANC_NO": "2026000616",
+     "SPSPLY_HSHLDCO": 89,
+     "SUPLY_AR": "113.1594",
+     "SUPLY_HSHLDCO": 78,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "인천광역시",
+   "sigungu": "검단구",
+   "umd": "왕길동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "084.4859A",
+     "area": 84.4859,
+     "price": 59980,
+     "cmp": {
+      "method": "v2c",
+      "per": 721.741475214403,
+      "market": 60977,
+      "gain": 997,
+      "rate": 0.01662220740246749,
+      "scope": "분양가 × 예상 웃돈 +1.7%(주변 시세 ÷ 분양가 -12%)",
+      "range": [
+       56571,
+       62935
+      ],
+      "gap": -0.1246406996661213,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 52951,
+       "rate": -0.117189063021007
+      },
+      "trend": 0.08246012494398247
+     },
+     "gen": 107,
+     "total": 229,
+     "first": 16,
+     "supply": 111.9166,
+     "jeonse": {
+      "deposit": 35785,
+      "n": 612,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.9966B",
+     "area": 84.9966,
+     "price": 59180,
+     "cmp": {
+      "method": "v2c",
+      "per": 709.1871010430464,
+      "market": 60278,
+      "gain": 1098,
+      "rate": 0.018553565393714094,
+      "scope": "분양가 × 예상 웃돈 +1.9%(주변 시세 ÷ 분양가 -10%)",
+      "range": [
+       55923,
+       62214
+      ],
+      "gap": -0.10518657416149929,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 53271,
+       "rate": -0.09984792159513349
+      },
+      "trend": 0.08246012494398247
+     },
+     "gen": 104,
+     "total": 224,
+     "first": 15,
+     "supply": 112.2394,
+     "jeonse": {
+      "deposit": 35763,
+      "n": 602,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.8261C",
+     "area": 84.8261,
+     "price": 59940,
+     "cmp": {
+      "method": "v2c",
+      "per": 718.697449508502,
+      "market": 60964,
+      "gain": 1024,
+      "rate": 0.01708375041708375,
+      "scope": "분양가 × 예상 웃돈 +1.7%(주변 시세 ÷ 분양가 -11%)",
+      "range": [
+       56559,
+       62922
+      ],
+      "gap": -0.11995496630699934,
+      "v1": {
+       "scope": "같은 시·군·구 분양권·입주권",
+       "market": 53164,
+       "rate": -0.11304637971304637
+      },
+      "trend": 0.08246012494398247
+     },
+     "gen": 78,
+     "total": 167,
+     "first": 11,
+     "supply": 113.1594,
+     "jeonse": {
+      "deposit": 35711,
+      "n": 605,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "주택유형": "민영",
+     "해당지역": "인천광역시 거주자",
+     "기타지역": "서울특별시 및 경기도 거주자",
+     "규제지역여부": "비규제지역",
+     "재당첨제한": "없음",
+     "전매제한": "6개월",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용",
+     "택지유형": "민간택지"
+    },
+    "resale_months": 6,
+    "resale_fallback_months": 6,
+    "residence_months": 0,
+    "movein_months": 45,
+    "deposit": 0.05,
+    "deposit_found": [
+     "10",
+     "5"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "인천광역시 거주자  서울특별시 및 경기도 거주자",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000616&pblancNo=2026000616&atchmnflSeqNo=2050508&atchmnflSn=6"
+   }
+  },
+  {
+   "key": "APT:2026000569:2026000569",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "코리아신탁(주)",
+    "CNSTRCT_ENTRPS_NM": "(주)대명건설",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-19",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-21",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-30",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-30",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-30",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-31",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-31",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-31",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-31",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://에르노클래식청주.kr",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000569",
+    "HOUSE_NM": "에르노 클래식 청주",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+    "HSSPLY_ZIP": "28115",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "203103",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": "한겨레 ",
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000569",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+    "PRZWNER_PRESNATN_DE": "2027-01-08",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2026-12-28",
+    "RCEPT_ENDDE": "2026-12-31",
+    "RCRIT_PBLANC_DE": "2026-12-18",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2026-12-28",
+    "SPSPLY_RCEPT_ENDDE": "2026-12-29",
+    "SUBSCRPT_AREA_CODE": "360",
+    "SUBSCRPT_AREA_CODE_NM": "충북",
+    "TOT_SUPLY_HSHLDCO": 612
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000569",
+     "HOUSE_TY": "084.9800A",
+     "INSTT_RECOMEND_HSHLDCO": 35,
+     "LFE_FRST_HSHLDCO": 24,
+     "LTTOT_TOP_AMOUNT": "56079",
+     "MNYCH_HSHLDCO": 35,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 35,
+     "NWWDS_HSHLDCO": 53,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 10,
+     "PBLANC_NO": "2026000569",
+     "SPSPLY_HSHLDCO": 263,
+     "SUPLY_AR": "120.8436",
+     "SUPLY_HSHLDCO": 94,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 71,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000569",
+     "HOUSE_TY": "084.8100B",
+     "INSTT_RECOMEND_HSHLDCO": 4,
+     "LFE_FRST_HSHLDCO": 3,
+     "LTTOT_TOP_AMOUNT": "54835",
+     "MNYCH_HSHLDCO": 4,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 4,
+     "NWWDS_HSHLDCO": 6,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
+     "PBLANC_NO": "2026000569",
+     "SPSPLY_HSHLDCO": 31,
+     "SUPLY_AR": "119.9278",
+     "SUPLY_HSHLDCO": 14,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 9,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000569",
+     "HOUSE_TY": "084.9700C",
+     "INSTT_RECOMEND_HSHLDCO": 4,
+     "LFE_FRST_HSHLDCO": 2,
+     "LTTOT_TOP_AMOUNT": "55571",
+     "MNYCH_HSHLDCO": 4,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 4,
+     "NWWDS_HSHLDCO": 6,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
+     "PBLANC_NO": "2026000569",
+     "SPSPLY_HSHLDCO": 29,
+     "SUPLY_AR": "120.3403",
+     "SUPLY_HSHLDCO": 13,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 8,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000569",
+     "HOUSE_TY": "096.9000A",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "66267",
+     "MNYCH_HSHLDCO": 8,
+     "MODEL_NO": "04",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
+     "PBLANC_NO": "2026000569",
+     "SPSPLY_HSHLDCO": 26,
+     "SUPLY_AR": "137.4090",
+     "SUPLY_HSHLDCO": 58,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 16,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000569",
+     "HOUSE_TY": "096.8700B",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "65992",
+     "MNYCH_HSHLDCO": 8,
+     "MODEL_NO": "05",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
+     "PBLANC_NO": "2026000569",
+     "SPSPLY_HSHLDCO": 26,
+     "SUPLY_AR": "136.8392",
+     "SUPLY_HSHLDCO": 58,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 16,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "충청북도",
+   "sigungu": "청주시 청원구",
+   "umd": "오창읍",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "084.9800A",
+     "area": 84.98,
+     "price": 56079,
+     "cmp": {
+      "method": "v2c",
+      "per": 669.9920432278122,
+      "market": 56936,
+      "gain": 857,
+      "rate": 0.015282012874694627,
+      "scope": "분양가 × 예상 웃돈 +1.5%(주변 시세 ÷ 분양가 -13%)",
+      "range": [
+       52822,
+       58764
+      ],
+      "gap": -0.1381114148843514,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
+       "market": 48845,
+       "rate": -0.1289965940904795
+      },
+      "trend": null
+     },
+     "gen": 94,
+     "total": 357,
+     "first": 24,
+     "supply": 120.8436,
+     "jeonse": {
+      "deposit": 38060,
+      "n": 5,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "084.8100B",
+     "area": 84.81,
+     "price": 54835,
+     "cmp": {
+      "method": "v2c",
+      "per": 657.7584335655182,
+      "market": 55784,
+      "gain": 949,
+      "rate": 0.017306464849092734,
+      "scope": "분양가 × 예상 웃돈 +1.7%(주변 시세 ÷ 분양가 -11%)",
+      "range": [
+       51754,
+       57575
+      ],
+      "gap": -0.11768115451127616,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
+       "market": 48747,
+       "rate": -0.11102398103401112
+      },
+      "trend": null
+     },
+     "gen": 14,
+     "total": 45,
+     "first": 3,
+     "supply": 119.9278,
+     "jeonse": {
+      "deposit": 37984,
+      "n": 5,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "084.9700C",
+     "area": 84.97,
+     "price": 55571,
+     "cmp": {
+      "method": "v2c",
+      "per": 664.5857072811784,
+      "market": 56470,
+      "gain": 899,
+      "rate": 0.016177502654262117,
+      "scope": "분양가 × 예상 웃돈 +1.6%(주변 시세 ÷ 분양가 -12%)",
+      "range": [
+       52390,
+       58283
+      ],
+      "gap": -0.1291291681083952,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
+       "market": 48839,
+       "rate": -0.12114232243436325
+      },
+      "trend": null
+     },
+     "gen": 13,
+     "total": 42,
+     "first": 2,
+     "supply": 120.3403,
+     "jeonse": {
+      "deposit": 38056,
+      "n": 5,
+      "scope": "같은 읍·면·동"
+     }
+    },
+    {
+     "ty": "096.9000A",
+     "area": 96.9,
+     "price": 66267,
+     "cmp": {
+      "method": "v2c",
+      "per": 691.8972812981565,
+      "market": 67045,
+      "gain": 778,
+      "rate": 0.011740383599680082,
+      "scope": "분양가 × 예상 웃돈 +1.2%(주변 시세 ÷ 분양가 -16%)",
+      "range": [
+       62200,
+       69197
+      ],
+      "gap": -0.1737784554987911,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 55696,
+       "rate": -0.15952133037560173
+      },
+      "trend": -0.033759612972455
+     },
+     "gen": 58,
+     "total": 84,
+     "first": 0,
+     "supply": 137.409,
+     "jeonse": null
+    },
+    {
+     "ty": "096.8700B",
+     "area": 96.87,
+     "price": 65992,
+     "cmp": {
+      "method": "v2c",
+      "per": 689.4994010076282,
+      "market": 66792,
+      "gain": 800,
+      "rate": 0.012122681537156019,
+      "scope": "분양가 × 예상 웃돈 +1.2%(주변 시세 ÷ 분양가 -16%)",
+      "range": [
+       61966,
+       68936
+      ],
+      "gap": -0.1699295877928495,
+      "v1": {
+       "scope": "같은 읍·면·동 분양권·입주권",
+       "market": 55679,
+       "rate": -0.15627651836586254
+      },
+      "trend": -0.033759612972455
+     },
+     "gen": 58,
+     "total": 84,
+     "first": 0,
+     "supply": 136.8392,
+     "jeonse": null
+    }
+   ],
+   "notice": {
+    "read": false,
+    "fetch_error": "",
+    "box": {},
+    "resale_months": null,
+    "resale_fallback_months": 0,
+    "residence_months": null,
+    "movein_months": 50,
+    "deposit": 0.05,
+    "deposit_found": [
+     "10",
+     "5"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000569&pblancNo=2026000569&atchmnflSeqNo=2064069&atchmnflSn=1"
+   }
+  },
   {
    "key": "APT:2026000646:2026000646",
    "kind": "APT",
@@ -427,7 +2375,7 @@
      "supply": 81.0218,
      "jeonse": {
       "deposit": 27141,
-      "n": 53,
+      "n": 55,
       "scope": "같은 읍·면·동"
      }
     },
@@ -460,7 +2408,7 @@
      "supply": 81.5628,
      "jeonse": {
       "deposit": 27304,
-      "n": 53,
+      "n": 55,
       "scope": "같은 읍·면·동"
      }
     },
@@ -493,7 +2441,7 @@
      "supply": 81.1276,
      "jeonse": {
       "deposit": 27150,
-      "n": 53,
+      "n": 55,
       "scope": "같은 읍·면·동"
      }
     }
@@ -1210,7 +3158,11 @@
      "total": 39,
      "first": 3,
      "supply": 62.477,
-     "jeonse": null
+     "jeonse": {
+      "deposit": 14008,
+      "n": 8,
+      "scope": "같은 시·군·구"
+     }
     },
     {
      "ty": "059.9620 ",
@@ -1306,8 +3258,8 @@
      "first": 9,
      "supply": 113.7808,
      "jeonse": {
-      "deposit": 22101,
-      "n": 109,
+      "deposit": 22118,
+      "n": 110,
       "scope": "같은 시·군·구"
      }
     },
@@ -1339,8 +3291,8 @@
      "first": 3,
      "supply": 113.1912,
      "jeonse": {
-      "deposit": 22112,
-      "n": 109,
+      "deposit": 22128,
+      "n": 110,
       "scope": "같은 시·군·구"
      }
     }
@@ -2113,30 +4065,30 @@
      "price": 71400,
      "cmp": {
       "method": "v2c",
-      "per": 838.7162057503942,
-      "market": 70747,
-      "gain": -653,
-      "rate": -0.009145658263305323,
-      "scope": "분양가 × 예상 웃돈 -0.9%(주변 시세 ÷ 분양가 -32%)",
+      "per": 837.6780971171297,
+      "market": 70659,
+      "gain": -741,
+      "rate": -0.010378151260504202,
+      "scope": "분양가 × 예상 웃돈 -1.0%(주변 시세 ÷ 분양가 -33%)",
       "range": [
-       65635,
-       73018
+       65554,
+       72928
       ],
-      "gap": -0.3866259764853739,
+      "gap": -0.3992637509914138,
       "v1": {
        "scope": "같은 시·군·구 분양권·입주권",
-       "market": 48505,
-       "rate": -0.32065826330532216
+       "market": 47896,
+       "rate": -0.329187675070028
       },
-      "trend": 0.05321524013960266
+      "trend": 0.03998869650386627
      },
      "gen": 60,
      "total": 148,
      "first": 10,
      "supply": 113.8812,
      "jeonse": {
-      "deposit": 33758,
-      "n": 29,
+      "deposit": 32946,
+      "n": 30,
       "scope": "같은 시·군·구"
      }
     },
@@ -2146,30 +4098,30 @@
      "price": 70600,
      "cmp": {
       "method": "v2c",
-      "per": 829.6841573352166,
-      "market": 70037,
-      "gain": -563,
-      "rate": -0.007974504249291785,
-      "scope": "분양가 × 예상 웃돈 -0.8%(주변 시세 ÷ 분양가 -31%)",
+      "per": 828.6572279868777,
+      "market": 69950,
+      "gain": -650,
+      "rate": -0.009206798866855524,
+      "scope": "분양가 × 예상 웃돈 -0.9%(주변 시세 ÷ 분양가 -32%)",
       "range": [
-       64976,
-       72285
+       64896,
+       72196
       ],
-      "gap": -0.3746223165861527,
+      "gap": -0.3872600910921929,
       "v1": {
        "scope": "같은 시·군·구 분양권·입주권",
-       "market": 48541,
-       "rate": -0.31245042492917846
+       "market": 47931,
+       "rate": -0.32109065155807365
       },
-      "trend": 0.05321524013960266
+      "trend": 0.03998869650386627
      },
      "gen": 29,
      "total": 74,
      "first": 5,
      "supply": 113.8417,
      "jeonse": {
-      "deposit": 33783,
-      "n": 29,
+      "deposit": 32970,
+      "n": 30,
       "scope": "같은 시·군·구"
      }
     },
@@ -2179,30 +4131,30 @@
      "price": 70900,
      "cmp": {
       "method": "v2c",
-      "per": 831.5974058898755,
-      "market": 70317,
-      "gain": -583,
-      "rate": -0.008222849083215796,
-      "scope": "분양가 × 예상 웃돈 -0.8%(주변 시세 ÷ 분양가 -31%)",
+      "per": 830.5681084463115,
+      "market": 70230,
+      "gain": -670,
+      "rate": -0.009449929478138223,
+      "scope": "분양가 × 예상 웃돈 -0.9%(주변 시세 ÷ 분양가 -32%)",
       "range": [
-       65236,
-       72574
+       65155,
+       72484
       ],
-      "gap": -0.37717591028909103,
+      "gap": -0.38981368479513095,
       "v1": {
        "scope": "같은 시·군·구 분양권·입주권",
-       "market": 48623,
-       "rate": -0.31420310296191817
+       "market": 48012,
+       "rate": -0.32282087447108604
       },
-      "trend": 0.05321524013960266
+      "trend": 0.03998869650386627
      },
      "gen": 60,
      "total": 148,
      "first": 10,
      "supply": 114.2002,
      "jeonse": {
-      "deposit": 33840,
-      "n": 29,
+      "deposit": 33026,
+      "n": 30,
       "scope": "같은 시·군·구"
      }
     },
@@ -2212,30 +4164,30 @@
      "price": 70600,
      "cmp": {
       "method": "v2c",
-      "per": 830.9032880610697,
-      "market": 70025,
-      "gain": -575,
-      "rate": -0.008144475920679886,
-      "scope": "분양가 × 예상 웃돈 -0.8%(주변 시세 ÷ 분양가 -31%)",
+      "per": 829.874849751627,
+      "market": 69939,
+      "gain": -661,
+      "rate": -0.009362606232294618,
+      "scope": "분양가 × 예상 웃돈 -0.9%(주변 시세 ÷ 분양가 -32%)",
       "range": [
-       64966,
-       72274
+       64885,
+       72184
       ],
-      "gap": -0.376250157886705,
+      "gap": -0.38888793239274516,
       "v1": {
        "scope": "같은 시·군·구 분양권·입주권",
-       "market": 48462,
-       "rate": -0.31356940509915016
+       "market": 47853,
+       "rate": -0.3221954674220963
       },
-      "trend": 0.05321524013960266
+      "trend": 0.03998869650386627
      },
      "gen": 26,
      "total": 66,
      "first": 4,
      "supply": 116.6304,
      "jeonse": {
-      "deposit": 33728,
-      "n": 29,
+      "deposit": 32917,
+      "n": 30,
       "scope": "같은 시·군·구"
      }
     }
@@ -3301,8 +5253,8 @@
      "first": 2,
      "supply": 84.15,
      "jeonse": {
-      "deposit": 27942,
-      "n": 19,
+      "deposit": 28428,
+      "n": 20,
       "scope": "같은 시·군·구"
      }
     },
@@ -3345,30 +5297,30 @@
      "price": 76200,
      "cmp": {
       "method": "v2c",
-      "per": 901.5805170262233,
-      "market": 76580,
-      "gain": 380,
-      "rate": 0.0049868766404199474,
-      "scope": "분양가 × 예상 웃돈 +0.5%(주변 시세 ÷ 분양가 -21%)",
+      "per": 905.5533289711925,
+      "market": 76918,
+      "gain": 718,
+      "rate": 0.00942257217847769,
+      "scope": "분양가 × 예상 웃돈 +0.9%(주변 시세 ÷ 분양가 -18%)",
       "range": [
-       71047,
-       79039
+       71360,
+       79387
       ],
-      "gap": -0.24206391458756635,
+      "gap": -0.19719843570167922,
       "v1": {
        "scope": "같은 시·군·구, 5년 이내 단지",
-       "market": 59817,
-       "rate": -0.215
+       "market": 62562,
+       "rate": -0.1789763779527559
       },
-      "trend": 0.02152107889574517
+      "trend": 0.0683957765515435
      },
      "gen": 61,
      "total": 136,
      "first": 9,
      "supply": 110.96,
      "jeonse": {
-      "deposit": 41142,
-      "n": 49,
+      "deposit": 41206,
+      "n": 50,
       "scope": "같은 시·군·구"
      }
     },
@@ -3378,30 +5330,30 @@
      "price": 77400,
      "cmp": {
       "method": "v2c",
-      "per": 914.5716376930366,
-      "market": 77665,
-      "gain": 265,
-      "rate": 0.0034237726098191213,
-      "scope": "분양가 × 예상 웃돈 +0.3%(주변 시세 ÷ 분양가 -23%)",
+      "per": 918.6016949737124,
+      "market": 78008,
+      "gain": 608,
+      "rate": 0.007855297157622738,
+      "scope": "분양가 × 예상 웃돈 +0.8%(주변 시세 ÷ 분양가 -19%)",
       "range": [
-       72054,
-       80159
+       72371,
+       80512
       ],
-      "gap": -0.2579247205407169,
+      "gap": -0.21305924165482987,
       "v1": {
        "scope": "같은 시·군·구, 5년 이내 단지",
-       "market": 59803,
-       "rate": -0.2273514211886305
+       "market": 62548,
+       "rate": -0.1918863049095607
       },
-      "trend": 0.02152107889574517
+      "trend": 0.0683957765515435
      },
      "gen": 20,
      "total": 43,
      "first": 3,
      "supply": 112.16,
      "jeonse": {
-      "deposit": 41132,
-      "n": 49,
+      "deposit": 41196,
+      "n": 50,
       "scope": "같은 시·군·구"
      }
     },
@@ -3411,30 +5363,30 @@
      "price": 77400,
      "cmp": {
       "method": "v2c",
-      "per": 914.1832371979026,
-      "market": 77669,
-      "gain": 269,
-      "rate": 0.003475452196382429,
-      "scope": "분양가 × 예상 웃돈 +0.3%(주변 시세 ÷ 분양가 -23%)",
+      "per": 918.2115829929182,
+      "market": 78011,
+      "gain": 611,
+      "rate": 0.00789405684754522,
+      "scope": "분양가 × 예상 웃돈 +0.8%(주변 시세 ÷ 분양가 -19%)",
       "range": [
-       72057,
-       80163
+       72374,
+       80516
       ],
-      "gap": -0.2574537998821436,
+      "gap": -0.21258832099625655,
       "v1": {
        "scope": "같은 시·군·구, 5년 이내 단지",
-       "market": 59832,
-       "rate": -0.22697674418604652
+       "market": 62577,
+       "rate": -0.19151162790697673
       },
-      "trend": 0.02152107889574517
+      "trend": 0.0683957765515435
      },
      "gen": 11,
      "total": 23,
      "first": 2,
      "supply": 112.75,
      "jeonse": {
-      "deposit": 41152,
-      "n": 49,
+      "deposit": 41216,
+      "n": 50,
       "scope": "같은 시·군·구"
      }
     }
@@ -3963,796 +5915,170 @@
    }
   },
   {
-   "key": "APT:2026000621:2026000621",
-   "kind": "APT",
+   "key": "무순위:2026910323:2026910323",
+   "kind": "무순위",
    "detail": {
-    "BSNS_MBY_NM": "한국토지주택공사 경기북부지역본부",
-    "CNSTRCT_ENTRPS_NM": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
-    "CNTRCT_CNCLS_BGNDE": "2027-03-25",
-    "CNTRCT_CNCLS_ENDDE": "2027-03-31",
-    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-15",
-    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-15",
-    "GNRL_RNK1_ETC_GG_ENDDE": null,
-    "GNRL_RNK1_ETC_GG_RCPTDE": null,
-    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-18",
-    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-18",
-    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_GG_ENDDE": null,
-    "GNRL_RNK2_ETC_GG_RCPTDE": null,
-    "HMPG_ADRES": "https://apply.lh.or.kr",
-    "HOUSE_DTL_SECD": "03",
-    "HOUSE_DTL_SECD_NM": "국민",
-    "HOUSE_MANAGE_NO": "2026000621",
-    "HOUSE_NM": "의정부법조타운지구 S1블록 공공분양주택",
-    "HOUSE_SECD": "01",
-    "HOUSE_SECD_NM": "APT",
-    "HSSPLY_ADRES": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
-    "HSSPLY_ZIP": "11822",
-    "IMPRMN_BSNS_AT": "N",
-    "LRSCL_BLDLND_AT": "N",
-    "MDAT_TRGET_AREA_SECD": "N",
-    "MVN_PREARNGE_YM": "203008",
-    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
-    "NSPRC_NM": "경기일보 ",
-    "PARCPRC_ULS_AT": "Y",
-    "PBLANC_NO": "2026000621",
-    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
-    "PRZWNER_PRESNATN_DE": "2027-01-06",
-    "PUBLIC_HOUSE_EARTH_AT": "Y",
-    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "Y",
-    "RCEPT_BGNDE": "2026-12-15",
-    "RCEPT_ENDDE": "2026-12-18",
-    "RCRIT_PBLANC_DE": "2026-12-04",
-    "RENT_SECD": "0",
-    "RENT_SECD_NM": "분양주택",
-    "SPECLT_RDN_EARTH_AT": "N",
+    "BSNS_MBY_NM": "(주)금강주택",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-11",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-12",
+    "GNRL_RCEPT_BGNDE": null,
+    "GNRL_RCEPT_ENDDE": null,
+    "HMPG_ADRES": "https://blog.naver.com/kkvista",
+    "HOUSE_MANAGE_NO": "2026910323",
+    "HOUSE_NM": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+    "HOUSE_SECD": "04",
+    "HOUSE_SECD_NM": "무순위",
+    "HSSPLY_ADRES": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+    "HSSPLY_ZIP": "18495",
+    "MVN_PREARNGE_YM": "202702",
+    "NSPRC_NM": null,
+    "PBLANC_NO": "2026910323",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+    "PRZWNER_PRESNATN_DE": "2026-12-29",
+    "RCRIT_PBLANC_DE": "2026-12-18",
     "SPSPLY_RCEPT_BGNDE": null,
     "SPSPLY_RCEPT_ENDDE": null,
     "SUBSCRPT_AREA_CODE": "410",
     "SUBSCRPT_AREA_CODE_NM": "경기",
-    "TOT_SUPLY_HSHLDCO": 354
+    "SUBSCRPT_RCEPT_BGNDE": "2026-12-23",
+    "SUBSCRPT_RCEPT_ENDDE": "2026-12-23",
+    "TOT_SUPLY_HSHLDCO": 7
    },
    "models": [
     {
-     "ETC_HSHLDCO": 4,
-     "HOUSE_MANAGE_NO": "2026000621",
-     "HOUSE_TY": "059.0000A",
-     "INSTT_RECOMEND_HSHLDCO": 29,
-     "LFE_FRST_HSHLDCO": 29,
-     "LTTOT_TOP_AMOUNT": "44807",
-     "MNYCH_HSHLDCO": 19,
+     "HOUSE_MANAGE_NO": "2026910323",
+     "HOUSE_TY": "084.7576A",
+     "LTTOT_TOP_AMOUNT": "46960",
      "MODEL_NO": "01",
-     "NWBB_HSHLDCO": 38,
-     "NWWDS_HSHLDCO": 19,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 6,
-     "PBLANC_NO": "2026000621",
-     "SPSPLY_HSHLDCO": 144,
-     "SUPLY_AR": "83.3736",
-     "SUPLY_HSHLDCO": 49,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
+     "PBLANC_NO": "2026910323",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": null,
+     "SUPLY_HSHLDCO": 2
     },
     {
-     "ETC_HSHLDCO": 1,
-     "HOUSE_MANAGE_NO": "2026000621",
-     "HOUSE_TY": "059.0000B",
-     "INSTT_RECOMEND_HSHLDCO": 11,
-     "LFE_FRST_HSHLDCO": 11,
-     "LTTOT_TOP_AMOUNT": "44770",
-     "MNYCH_HSHLDCO": 7,
+     "HOUSE_MANAGE_NO": "2026910323",
+     "HOUSE_TY": "084.9856B",
+     "LTTOT_TOP_AMOUNT": "49180",
      "MODEL_NO": "02",
-     "NWBB_HSHLDCO": 14,
-     "NWWDS_HSHLDCO": 7,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
-     "PBLANC_NO": "2026000621",
-     "SPSPLY_HSHLDCO": 53,
-     "SUPLY_AR": "83.3041",
-     "SUPLY_HSHLDCO": 20,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
+     "PBLANC_NO": "2026910323",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": null,
+     "SUPLY_HSHLDCO": 4
     },
     {
-     "ETC_HSHLDCO": 1,
-     "HOUSE_MANAGE_NO": "2026000621",
-     "HOUSE_TY": "074.0000A",
-     "INSTT_RECOMEND_HSHLDCO": 6,
-     "LFE_FRST_HSHLDCO": 6,
-     "LTTOT_TOP_AMOUNT": "54283",
-     "MNYCH_HSHLDCO": 4,
+     "HOUSE_MANAGE_NO": "2026910323",
+     "HOUSE_TY": "100.8334A",
+     "LTTOT_TOP_AMOUNT": "54820",
      "MODEL_NO": "03",
-     "NWBB_HSHLDCO": 8,
-     "NWWDS_HSHLDCO": 4,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
-     "PBLANC_NO": "2026000621",
-     "SPSPLY_HSHLDCO": 30,
-     "SUPLY_AR": "104.1301",
-     "SUPLY_HSHLDCO": 8,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 1,
-     "HOUSE_MANAGE_NO": "2026000621",
-     "HOUSE_TY": "084.0000A",
-     "INSTT_RECOMEND_HSHLDCO": 8,
-     "LFE_FRST_HSHLDCO": 8,
-     "LTTOT_TOP_AMOUNT": "61581",
-     "MNYCH_HSHLDCO": 5,
-     "MODEL_NO": "04",
-     "NWBB_HSHLDCO": 10,
-     "NWWDS_HSHLDCO": 5,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 2,
-     "PBLANC_NO": "2026000621",
-     "SPSPLY_HSHLDCO": 39,
-     "SUPLY_AR": "118.1300",
-     "SUPLY_HSHLDCO": 11,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
+     "PBLANC_NO": "2026910323",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": null,
+     "SUPLY_HSHLDCO": 1
     }
    ],
    "sido": "경기도",
-   "sigungu": "의정부시",
-   "umd": "고산동",
+   "sigungu": "화성시 동탄구",
+   "umd": "",
    "closed": false,
    "rent": false,
    "notes": [],
    "types": [
     {
-     "ty": "059.0000A",
-     "area": 59.0,
-     "price": 44807,
+     "ty": "084.7576A",
+     "area": 84.7576,
+     "price": 46960,
      "cmp": {
       "method": "v2c",
-      "per": 761.306371654453,
-      "market": 44917,
-      "gain": 110,
-      "rate": 0.002454973553239449,
-      "scope": "분양가 × 예상 웃돈 +0.2%(주변 시세 ÷ 분양가 -23%)",
+      "per": 587.1944565325626,
+      "market": 49769,
+      "gain": 2809,
+      "rate": 0.05981686541737649,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
       "range": [
-       41672,
-       46359
+       46173,
+       51367
       ],
-      "gap": -0.267819842599405,
+      "gap": 0.3,
       "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 34279,
-       "rate": -0.23496328698640837
+       "scope": "같은 시·군·구, 5년 이내 단지",
+       "market": 153130,
+       "rate": 2.260860306643952
       },
-      "trend": 0.05938306821319683
+      "trend": -0.00011127351576689648
      },
-     "gen": 49,
-     "total": 193,
-     "first": 29,
-     "supply": 83.3736,
+     "gen": 2,
+     "total": 2,
+     "first": 0,
+     "supply": 0.0,
      "jeonse": {
-      "deposit": 27621,
-      "n": 10,
-      "scope": "같은 읍·면·동"
-     }
-    },
-    {
-     "ty": "059.0000B",
-     "area": 59.0,
-     "price": 44770,
-     "cmp": {
-      "method": "v2c",
-      "per": 760.7392980449436,
-      "market": 44884,
-      "gain": 114,
-      "rate": 0.0025463480008934554,
-      "scope": "분양가 × 예상 웃돈 +0.3%(주변 시세 ÷ 분양가 -23%)",
-      "range": [
-       41640,
-       46325
-      ],
-      "gap": -0.26699373763709955,
-      "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 34279,
-       "rate": -0.23433102524011615
-      },
-      "trend": 0.05938306821319683
-     },
-     "gen": 20,
-     "total": 73,
-     "first": 11,
-     "supply": 83.3041,
-     "jeonse": {
-      "deposit": 27621,
-      "n": 10,
-      "scope": "같은 읍·면·동"
-     }
-    },
-    {
-     "ty": "074.0000A",
-     "area": 74.0,
-     "price": 54283,
-     "cmp": {
-      "method": "v2c",
-      "per": 737.8596823308167,
-      "market": 54602,
-      "gain": 319,
-      "rate": 0.005876609619954682,
-      "scope": "분양가 × 예상 웃돈 +0.6%(주변 시세 ÷ 분양가 -21%)",
-      "range": [
-       50656,
-       56355
-      ],
-      "gap": -0.23313891850085147,
-      "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지(다른 주택형 평단 적용)",
-       "market": 42994,
-       "rate": -0.2079656614409668
-      },
-      "trend": null
-     },
-     "gen": 8,
-     "total": 38,
-     "first": 6,
-     "supply": 104.1301,
-     "jeonse": {
-      "deposit": 38858,
-      "n": 28,
+      "deposit": 43923,
+      "n": 54,
       "scope": "같은 시·군·구"
      }
     },
     {
-     "ty": "084.0000A",
-     "area": 84.0,
-     "price": 61581,
+     "ty": "084.9856B",
+     "area": 84.9856,
+     "price": 49180,
      "cmp": {
       "method": "v2c",
-      "per": 737.4541902287517,
-      "market": 61946,
-      "gain": 365,
-      "rate": 0.005927152855588575,
-      "scope": "분양가 × 예상 웃돈 +0.6%(주변 시세 ÷ 분양가 -21%)",
+      "per": 613.3038470984901,
+      "market": 52122,
+      "gain": 2942,
+      "rate": 0.05982106547376983,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
       "range": [
-       57470,
-       63935
+       48356,
+       53795
       ],
-      "gap": -0.23252949184978272,
+      "gap": 0.3,
       "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지(다른 주택형 평단 적용)",
-       "market": 48805,
-       "rate": -0.20746658872054694
+       "scope": "같은 시·군·구, 5년 이내 단지",
+       "market": 153542,
+       "rate": 2.1220414802765353
       },
-      "trend": null
+      "trend": -0.00011127351576689648
      },
-     "gen": 11,
-     "total": 50,
-     "first": 8,
-     "supply": 118.13,
+     "gen": 4,
+     "total": 4,
+     "first": 0,
+     "supply": 0.0,
      "jeonse": {
-      "deposit": 44102,
-      "n": 75,
-      "scope": "같은 시·군·구"
-     }
-    }
-   ],
-   "notice": {
-    "read": false,
-    "fetch_error": "청약홈 공고: 상세 화면에 공고문 첨부 주소가 없다",
-    "box": {},
-    "resale_months": null,
-    "resale_fallback_months": 36,
-    "residence_months": null,
-    "movein_months": 43,
-    "deposit": null,
-    "deposit_found": [],
-    "mid_interest": null,
-    "mid_loan": false,
-    "regulated": false,
-    "region_text": "",
-    "pdf_url": ""
-   }
-  },
-  {
-   "key": "APT:2026000617:2026000617",
-   "kind": "APT",
-   "detail": {
-    "BSNS_MBY_NM": "한국토지주택공사 경기북부지역본부",
-    "CNSTRCT_ENTRPS_NM": "디엘건설 주식회사, (주) 대림",
-    "CNTRCT_CNCLS_BGNDE": "2027-03-25",
-    "CNTRCT_CNCLS_ENDDE": "2027-03-31",
-    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-15",
-    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-15",
-    "GNRL_RNK1_ETC_GG_ENDDE": null,
-    "GNRL_RNK1_ETC_GG_RCPTDE": null,
-    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-18",
-    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-18",
-    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_GG_ENDDE": null,
-    "GNRL_RNK2_ETC_GG_RCPTDE": null,
-    "HMPG_ADRES": "https://apply.lh.or.kr/",
-    "HOUSE_DTL_SECD": "03",
-    "HOUSE_DTL_SECD_NM": "국민",
-    "HOUSE_MANAGE_NO": "2026000617",
-    "HOUSE_NM": "의정부법조타운지구 S3블록 공공분양주택",
-    "HOUSE_SECD": "01",
-    "HOUSE_SECD_NM": "APT",
-    "HSSPLY_ADRES": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-    "HSSPLY_ZIP": "11798",
-    "IMPRMN_BSNS_AT": "N",
-    "LRSCL_BLDLND_AT": "N",
-    "MDAT_TRGET_AREA_SECD": "N",
-    "MVN_PREARNGE_YM": "203001",
-    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
-    "NSPRC_NM": "경기일보 ",
-    "PARCPRC_ULS_AT": "Y",
-    "PBLANC_NO": "2026000617",
-    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
-    "PRZWNER_PRESNATN_DE": "2027-01-05",
-    "PUBLIC_HOUSE_EARTH_AT": "Y",
-    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "Y",
-    "RCEPT_BGNDE": "2026-12-15",
-    "RCEPT_ENDDE": "2026-12-18",
-    "RCRIT_PBLANC_DE": "2026-12-04",
-    "RENT_SECD": "0",
-    "RENT_SECD_NM": "분양주택",
-    "SPECLT_RDN_EARTH_AT": "N",
-    "SPSPLY_RCEPT_BGNDE": null,
-    "SPSPLY_RCEPT_ENDDE": null,
-    "SUBSCRPT_AREA_CODE": "410",
-    "SUBSCRPT_AREA_CODE_NM": "경기",
-    "TOT_SUPLY_HSHLDCO": 544
-   },
-   "models": [
-    {
-     "ETC_HSHLDCO": 5,
-     "HOUSE_MANAGE_NO": "2026000617",
-     "HOUSE_TY": "059.0000A",
-     "INSTT_RECOMEND_HSHLDCO": 40,
-     "LFE_FRST_HSHLDCO": 40,
-     "LTTOT_TOP_AMOUNT": "44831",
-     "MNYCH_HSHLDCO": 26,
-     "MODEL_NO": "01",
-     "NWBB_HSHLDCO": 54,
-     "NWWDS_HSHLDCO": 26,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 8,
-     "PBLANC_NO": "2026000617",
-     "SPSPLY_HSHLDCO": 199,
-     "SUPLY_AR": "81.4736",
-     "SUPLY_HSHLDCO": 70,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 3,
-     "HOUSE_MANAGE_NO": "2026000617",
-     "HOUSE_TY": "059.0000B",
-     "INSTT_RECOMEND_HSHLDCO": 21,
-     "LFE_FRST_HSHLDCO": 21,
-     "LTTOT_TOP_AMOUNT": "44794",
-     "MNYCH_HSHLDCO": 14,
-     "MODEL_NO": "02",
-     "NWBB_HSHLDCO": 28,
-     "NWWDS_HSHLDCO": 14,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 4,
-     "PBLANC_NO": "2026000617",
-     "SPSPLY_HSHLDCO": 105,
-     "SUPLY_AR": "81.4057",
-     "SUPLY_HSHLDCO": 38,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 3,
-     "HOUSE_MANAGE_NO": "2026000617",
-     "HOUSE_TY": "081.0000A",
-     "INSTT_RECOMEND_HSHLDCO": 12,
-     "LFE_FRST_HSHLDCO": 13,
-     "LTTOT_TOP_AMOUNT": "59352",
-     "MNYCH_HSHLDCO": 9,
-     "MODEL_NO": "03",
-     "NWBB_HSHLDCO": 17,
-     "NWWDS_HSHLDCO": 9,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 3,
-     "PBLANC_NO": "2026000617",
-     "SPSPLY_HSHLDCO": 66,
-     "SUPLY_AR": "111.1992",
-     "SUPLY_HSHLDCO": 20,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 1,
-     "HOUSE_MANAGE_NO": "2026000617",
-     "HOUSE_TY": "081.0000B",
-     "INSTT_RECOMEND_HSHLDCO": 7,
-     "LFE_FRST_HSHLDCO": 7,
-     "LTTOT_TOP_AMOUNT": "59374",
-     "MNYCH_HSHLDCO": 5,
-     "MODEL_NO": "04",
-     "NWBB_HSHLDCO": 9,
-     "NWWDS_HSHLDCO": 5,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
-     "PBLANC_NO": "2026000617",
-     "SPSPLY_HSHLDCO": 35,
-     "SUPLY_AR": "111.2399",
-     "SUPLY_HSHLDCO": 11,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-     "YGMN_HSHLDCO": 0
-    }
-   ],
-   "sido": "경기도",
-   "sigungu": "의정부시",
-   "umd": "고산동",
-   "closed": false,
-   "rent": false,
-   "notes": [],
-   "types": [
-    {
-     "ty": "059.0000A",
-     "area": 59.0,
-     "price": 44831,
-     "cmp": {
-      "method": "v2c",
-      "per": 761.6741786459047,
-      "market": 44939,
-      "gain": 108,
-      "rate": 0.002409047311012469,
-      "scope": "분양가 × 예상 웃돈 +0.2%(주변 시세 ÷ 분양가 -24%)",
-      "range": [
-       41692,
-       46382
-      ],
-      "gap": -0.2683553297939763,
-      "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 34279,
-       "rate": -0.23537284468336642
-      },
-      "trend": 0.05938306821319683
-     },
-     "gen": 70,
-     "total": 269,
-     "first": 40,
-     "supply": 81.4736,
-     "jeonse": {
-      "deposit": 27621,
-      "n": 10,
-      "scope": "같은 읍·면·동"
-     }
-    },
-    {
-     "ty": "059.0000B",
-     "area": 59.0,
-     "price": 44794,
-     "cmp": {
-      "method": "v2c",
-      "per": 761.1071348066486,
-      "market": 44905,
-      "gain": 111,
-      "rate": 0.002478010447827834,
-      "scope": "분양가 × 예상 웃돈 +0.2%(주변 시세 ÷ 분양가 -23%)",
-      "range": [
-       41661,
-       46347
-      ],
-      "gap": -0.2675296672645043,
-      "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 34279,
-       "rate": -0.23474125999017725
-      },
-      "trend": 0.05938306821319683
-     },
-     "gen": 38,
-     "total": 143,
-     "first": 21,
-     "supply": 81.4057,
-     "jeonse": {
-      "deposit": 27621,
-      "n": 10,
-      "scope": "같은 읍·면·동"
-     }
-    },
-    {
-     "ty": "081.0000A",
-     "area": 81.0,
-     "price": 59352,
-     "cmp": {
-      "method": "v2c",
-      "per": 737.1217276681947,
-      "market": 59707,
-      "gain": 355,
-      "rate": 0.005981264321337107,
-      "scope": "분양가 × 예상 웃돈 +0.6%(주변 시세 ÷ 분양가 -21%)",
-      "range": [
-       55393,
-       61624
-      ],
-      "gap": -0.23202957350473075,
-      "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지(다른 주택형 평단 적용)",
-       "market": 47062,
-       "rate": -0.20706968594150155
-      },
-      "trend": null
-     },
-     "gen": 20,
-     "total": 86,
-     "first": 13,
-     "supply": 111.1992,
-     "jeonse": {
-      "deposit": 42527,
-      "n": 75,
+      "deposit": 44041,
+      "n": 54,
       "scope": "같은 시·군·구"
      }
     },
     {
-     "ty": "081.0000B",
-     "area": 81.0,
-     "price": 59374,
+     "ty": "100.8334A",
+     "area": 100.8334,
+     "price": 54820,
      "cmp": {
       "method": "v2c",
-      "per": 737.3681756046448,
-      "market": 59727,
-      "gain": 353,
-      "rate": 0.0059453632903291006,
-      "scope": "분양가 × 예상 웃돈 +0.6%(주변 시세 ÷ 분양가 -21%)",
+      "per": 576.19187405088,
+      "market": 58099,
+      "gain": 3279,
+      "rate": 0.059813936519518426,
+      "scope": "분양가 × 예상 웃돈 +6.0%(주변 시세 ÷ 분양가 +35%)",
       "range": [
-       55411,
-       61644
+       53901,
+       59965
       ],
-      "gap": -0.23240017472521823,
+      "gap": 0.3,
       "v1": {
-       "scope": "같은 읍·면·동, 5년 이내 단지(다른 주택형 평단 적용)",
-       "market": 47062,
-       "rate": -0.20736349243776736
+       "scope": "같은 시·군·구, 5년 이내 단지",
+       "market": 134043,
+       "rate": 1.4451477562933237
       },
-      "trend": null
+      "trend": -0.12116041820147605
      },
-     "gen": 11,
-     "total": 46,
-     "first": 7,
-     "supply": 111.2399,
+     "gen": 1,
+     "total": 1,
+     "first": 0,
+     "supply": 0.0,
      "jeonse": {
-      "deposit": 42527,
-      "n": 75,
-      "scope": "같은 시·군·구"
-     }
-    }
-   ],
-   "notice": {
-    "read": false,
-    "fetch_error": "청약홈 공고: 상세 화면에 공고문 첨부 주소가 없다",
-    "box": {},
-    "resale_months": null,
-    "resale_fallback_months": 36,
-    "residence_months": null,
-    "movein_months": 36,
-    "deposit": null,
-    "deposit_found": [],
-    "mid_interest": null,
-    "mid_loan": false,
-    "regulated": false,
-    "region_text": "",
-    "pdf_url": ""
-   }
-  },
-  {
-   "key": "APT:2026000595:2026000595",
-   "kind": "APT",
-   "detail": {
-    "BSNS_MBY_NM": "코리아신탁(주)",
-    "CNSTRCT_ENTRPS_NM": "라온건설(주)",
-    "CNTRCT_CNCLS_BGNDE": "2027-01-04",
-    "CNTRCT_CNCLS_ENDDE": "2027-01-06",
-    "GNRL_RNK1_CRSPAREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_CRSPAREA_RCPTDE": "2026-12-16",
-    "GNRL_RNK1_ETC_AREA_ENDDE": "2026-12-16",
-    "GNRL_RNK1_ETC_AREA_RCPTDE": "2026-12-16",
-    "GNRL_RNK1_ETC_GG_ENDDE": null,
-    "GNRL_RNK1_ETC_GG_RCPTDE": null,
-    "GNRL_RNK2_CRSPAREA_ENDDE": "2026-12-17",
-    "GNRL_RNK2_CRSPAREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_AREA_ENDDE": "2026-12-17",
-    "GNRL_RNK2_ETC_AREA_RCPTDE": "2026-12-17",
-    "GNRL_RNK2_ETC_GG_ENDDE": null,
-    "GNRL_RNK2_ETC_GG_RCPTDE": null,
-    "HMPG_ADRES": "http://yongin-raon.com",
-    "HOUSE_DTL_SECD": "01",
-    "HOUSE_DTL_SECD_NM": "민영",
-    "HOUSE_MANAGE_NO": "2026000595",
-    "HOUSE_NM": "용인반도체클러스터 라온프라이빗 파크원",
-    "HOUSE_SECD": "01",
-    "HOUSE_SECD_NM": "APT",
-    "HSSPLY_ADRES": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-    "HSSPLY_ZIP": "17168",
-    "IMPRMN_BSNS_AT": "N",
-    "LRSCL_BLDLND_AT": "N",
-    "MDAT_TRGET_AREA_SECD": "N",
-    "MVN_PREARNGE_YM": "202908",
-    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
-    "NSPRC_NM": "이데일리",
-    "PARCPRC_ULS_AT": "Y",
-    "PBLANC_NO": "2026000595",
-    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-    "PRZWNER_PRESNATN_DE": "2026-12-23",
-    "PUBLIC_HOUSE_EARTH_AT": "N",
-    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
-    "RCEPT_BGNDE": "2026-12-14",
-    "RCEPT_ENDDE": "2026-12-17",
-    "RCRIT_PBLANC_DE": "2026-12-04",
-    "RENT_SECD": "0",
-    "RENT_SECD_NM": "분양주택",
-    "SPECLT_RDN_EARTH_AT": "N",
-    "SPSPLY_RCEPT_BGNDE": "2026-12-14",
-    "SPSPLY_RCEPT_ENDDE": "2026-12-15",
-    "SUBSCRPT_AREA_CODE": "410",
-    "SUBSCRPT_AREA_CODE_NM": "경기",
-    "TOT_SUPLY_HSHLDCO": 564
-   },
-   "models": [
-    {
-     "ETC_HSHLDCO": 0,
-     "HOUSE_MANAGE_NO": "2026000595",
-     "HOUSE_TY": "059.9800A",
-     "INSTT_RECOMEND_HSHLDCO": 21,
-     "LFE_FRST_HSHLDCO": 36,
-     "LTTOT_TOP_AMOUNT": "43950",
-     "MNYCH_HSHLDCO": 21,
-     "MODEL_NO": "01",
-     "NWBB_HSHLDCO": 21,
-     "NWWDS_HSHLDCO": 32,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 7,
-     "PBLANC_NO": "2026000595",
-     "SPSPLY_HSHLDCO": 201,
-     "SUPLY_AR": "80.5753",
-     "SUPLY_HSHLDCO": 9,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 63,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 0,
-     "HOUSE_MANAGE_NO": "2026000595",
-     "HOUSE_TY": "059.9800B",
-     "INSTT_RECOMEND_HSHLDCO": 14,
-     "LFE_FRST_HSHLDCO": 24,
-     "LTTOT_TOP_AMOUNT": "43000",
-     "MNYCH_HSHLDCO": 14,
-     "MODEL_NO": "02",
-     "NWBB_HSHLDCO": 14,
-     "NWWDS_HSHLDCO": 21,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 5,
-     "PBLANC_NO": "2026000595",
-     "SPSPLY_HSHLDCO": 133,
-     "SUPLY_AR": "80.7653",
-     "SUPLY_HSHLDCO": 3,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 41,
-     "YGMN_HSHLDCO": 0
-    },
-    {
-     "ETC_HSHLDCO": 0,
-     "HOUSE_MANAGE_NO": "2026000595",
-     "HOUSE_TY": "084.9800 ",
-     "INSTT_RECOMEND_HSHLDCO": 22,
-     "LFE_FRST_HSHLDCO": 38,
-     "LTTOT_TOP_AMOUNT": "56130",
-     "MNYCH_HSHLDCO": 22,
-     "MODEL_NO": "03",
-     "NWBB_HSHLDCO": 22,
-     "NWWDS_HSHLDCO": 33,
-     "OLD_PARNTS_SUPORT_HSHLDCO": 7,
-     "PBLANC_NO": "2026000595",
-     "SPSPLY_HSHLDCO": 210,
-     "SUPLY_AR": "112.6637",
-     "SUPLY_HSHLDCO": 8,
-     "TRANSR_INSTT_ENFSN_HSHLDCO": 66,
-     "YGMN_HSHLDCO": 0
-    }
-   ],
-   "sido": "경기도",
-   "sigungu": "용인시 처인구",
-   "umd": "원삼면",
-   "closed": true,
-   "rent": false,
-   "notes": [],
-   "types": [
-    {
-     "ty": "059.9800A",
-     "area": 59.98,
-     "price": 43950,
-     "cmp": {
-      "method": "v2c",
-      "per": 766.4769808948802,
-      "market": 45973,
-      "gain": 2023,
-      "rate": 0.046029579067121726,
-      "scope": "분양가 × 예상 웃돈 +4.6%(주변 시세 ÷ 분양가 +18%)",
-      "range": [
-       42651,
-       47449
-      ],
-      "gap": 0.16640751653223,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 51907,
-       "rate": 0.1810466439135381
-      },
-      "trend": 0.008466567967482241
-     },
-     "gen": 9,
-     "total": 210,
-     "first": 36,
-     "supply": 80.5753,
-     "jeonse": {
-      "deposit": 32998,
-      "n": 70,
-      "scope": "같은 시·군·구"
-     }
-    },
-    {
-     "ty": "059.9800B",
-     "area": 59.98,
-     "price": 43000,
-     "cmp": {
-      "method": "v2c",
-      "per": 751.5169048886868,
-      "market": 45076,
-      "gain": 2076,
-      "rate": 0.04827906976744186,
-      "scope": "분양가 × 예상 웃돈 +4.8%(주변 시세 ÷ 분양가 +21%)",
-      "range": [
-       41819,
-       46523
-      ],
-      "gap": 0.1882600249698536,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 51907,
-       "rate": 0.20713953488372094
-      },
-      "trend": 0.008466567967482241
-     },
-     "gen": 3,
-     "total": 136,
-     "first": 24,
-     "supply": 80.7653,
-     "jeonse": {
-      "deposit": 32998,
-      "n": 70,
-      "scope": "같은 시·군·구"
-     }
-    },
-    {
-     "ty": "084.9800 ",
-     "area": 84.98,
-     "price": 56130,
-     "cmp": {
-      "method": "v2c",
-      "per": 687.5354082426596,
-      "market": 58427,
-      "gain": 2297,
-      "rate": 0.040922857651879564,
-      "scope": "분양가 × 예상 웃돈 +4.1%(주변 시세 ÷ 분양가 +12%)",
-      "range": [
-       54205,
-       60303
-      ],
-      "gap": 0.11636283534012279,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 63057,
-       "rate": 0.12340994120791021
-      },
-      "trend": 0.06642392471581182
-     },
-     "gen": 8,
-     "total": 218,
-     "first": 38,
-     "supply": 112.6637,
-     "jeonse": {
-      "deposit": 41031,
-      "n": 84,
+      "deposit": 61803,
+      "n": 25,
       "scope": "같은 시·군·구"
      }
     }
@@ -4761,30 +6087,24 @@
     "read": true,
     "fetch_error": "",
     "box": {
-     "기타지역": "전국 거주자 (「주택공급에 관한 규칙」 제4조제1항제3호바목에 따른 공급단지)",
-     "주택유형": "민영",
-     "해당지역": "경기도 용인시 거주자",
-     "규제지역여부": "비규제지역",
-     "재당첨제한": "10년",
-     "전매제한": "3년",
-     "거주의무기간": "없음",
-     "분양가상한제": "적용",
-     "택지유형": "공공택지"
+     "전매제한": "최초 당첨자발표일(2023.04.26.)로부터 3년간 적용되어 현재 전매제한 기간 도과 무순위(사후)",
+     "재당첨제한": "없음 최초",
+     "거주의무기간": "5년",
+     "분양가상한제": "적용"
     },
-    "resale_months": 36,
-    "resale_fallback_months": 36,
-    "residence_months": 0,
-    "movein_months": 32,
-    "deposit": 0.05,
+    "resale_months": null,
+    "resale_fallback_months": 6,
+    "residence_months": 60,
+    "movein_months": 2,
+    "deposit": 0.2,
     "deposit_found": [
-     "10",
-     "5"
+     "20"
     ],
-    "mid_interest": "이자후불",
-    "mid_loan": true,
+    "mid_interest": null,
+    "mid_loan": false,
     "regulated": false,
-    "region_text": "경기도 용인시 거주자  전국 거주자 (「주택공급에 관한 규칙」 제4조제1항제3호바목에 따른 공급단지)",
-    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000595&pblancNo=2026000595&atchmnflSeqNo=2044045&atchmnflSn=2"
+    "region_text": "",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910323&pblancNo=2026910323&atchmnflSeqNo=2050346&atchmnflSn=3"
    }
   },
   {
@@ -5132,7 +6452,7 @@
      "supply": 0.0,
      "jeonse": {
       "deposit": 34990,
-      "n": 88,
+      "n": 90,
       "scope": "같은 시·군·구"
      }
     },
@@ -5165,7 +6485,7 @@
      "supply": 0.0,
      "jeonse": {
       "deposit": 34992,
-      "n": 88,
+      "n": 90,
       "scope": "같은 시·군·구"
      }
     }
@@ -6061,306 +7381,6 @@
     "regulated": false,
     "region_text": "",
     "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910320&pblancNo=2026910320&atchmnflSeqNo=2049992&atchmnflSn=5"
-   }
-  },
-  {
-   "key": "무순위:2026910310:2026910310",
-   "kind": "무순위",
-   "detail": {
-    "BSNS_MBY_NM": "(주)반도건설",
-    "CNTRCT_CNCLS_BGNDE": "2026-12-17",
-    "CNTRCT_CNCLS_ENDDE": "2026-12-17",
-    "GNRL_RCEPT_BGNDE": null,
-    "GNRL_RCEPT_ENDDE": null,
-    "HMPG_ADRES": "https://www.gy-bando.com",
-    "HOUSE_MANAGE_NO": "2026910310",
-    "HOUSE_NM": "계양신도시 카이브 유보라(AC3BL)",
-    "HOUSE_SECD": "04",
-    "HOUSE_SECD_NM": "무순위",
-    "HSSPLY_ADRES": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-    "HSSPLY_ZIP": "21013",
-    "MVN_PREARNGE_YM": "202908",
-    "NSPRC_NM": null,
-    "PBLANC_NO": "2026910310",
-    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
-    "PRZWNER_PRESNATN_DE": "2026-12-14",
-    "RCRIT_PBLANC_DE": "2026-12-04",
-    "SPSPLY_RCEPT_BGNDE": null,
-    "SPSPLY_RCEPT_ENDDE": null,
-    "SUBSCRPT_AREA_CODE": "400",
-    "SUBSCRPT_AREA_CODE_NM": "인천",
-    "SUBSCRPT_RCEPT_BGNDE": "2026-12-09",
-    "SUBSCRPT_RCEPT_ENDDE": "2026-12-09",
-    "TOT_SUPLY_HSHLDCO": 190
-   },
-   "models": [
-    {
-     "HOUSE_MANAGE_NO": "2026910310",
-     "HOUSE_TY": "084.3473A",
-     "LTTOT_TOP_AMOUNT": "82600",
-     "MODEL_NO": "01",
-     "PBLANC_NO": "2026910310",
-     "SPSPLY_HSHLDCO": 0,
-     "SUPLY_AR": null,
-     "SUPLY_HSHLDCO": 170
-    },
-    {
-     "HOUSE_MANAGE_NO": "2026910310",
-     "HOUSE_TY": "084.9714E",
-     "LTTOT_TOP_AMOUNT": "81850",
-     "MODEL_NO": "02",
-     "PBLANC_NO": "2026910310",
-     "SPSPLY_HSHLDCO": 0,
-     "SUPLY_AR": null,
-     "SUPLY_HSHLDCO": 20
-    }
-   ],
-   "sido": "인천광역시",
-   "sigungu": "계양구",
-   "umd": "동양동",
-   "closed": true,
-   "rent": false,
-   "notes": [],
-   "types": [
-    {
-     "ty": "084.3473A",
-     "area": 84.3473,
-     "price": 82600,
-     "cmp": {
-      "method": "v2c",
-      "per": 987.0308571532019,
-      "market": 83253,
-      "gain": 653,
-      "rate": 0.007905569007263923,
-      "scope": "분양가 × 예상 웃돈 +0.8%(주변 시세 ÷ 분양가 -19%)",
-      "range": [
-       77238,
-       85926
-      ],
-      "gap": -0.21245773458340614,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 66790,
-       "rate": -0.19140435835351088
-      },
-      "trend": -0.003953388512963341
-     },
-     "gen": 170,
-     "total": 170,
-     "first": 0,
-     "supply": 0.0,
-     "jeonse": {
-      "deposit": 44662,
-      "n": 23,
-      "scope": "같은 시·군·구"
-     }
-    },
-    {
-     "ty": "084.9714E",
-     "area": 84.9714,
-     "price": 81850,
-     "cmp": {
-      "method": "v2c",
-      "per": 972.4555228739205,
-      "market": 82631,
-      "gain": 781,
-      "rate": 0.00954184483811851,
-      "scope": "분양가 × 예상 웃돈 +1.0%(주변 시세 ÷ 분양가 -18%)",
-      "range": [
-       76660,
-       85284
-      ],
-      "gap": -0.19596442758583682,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 67284,
-       "rate": -0.17795968234575443
-      },
-      "trend": -0.003953388512963341
-     },
-     "gen": 20,
-     "total": 20,
-     "first": 0,
-     "supply": 0.0,
-     "jeonse": {
-      "deposit": 45022,
-      "n": 20,
-      "scope": "같은 시·군·구"
-     }
-    }
-   ],
-   "notice": {
-    "read": true,
-    "fetch_error": "",
-    "box": {
-     "재당첨제한": "없음 최초",
-     "전매제한": "최초 당첨자발표일(2026.11.10.)로부터 3년 무순위(사후)",
-     "거주의무기간": "없음",
-     "분양가상한제": "적용"
-    },
-    "resale_months": null,
-    "resale_fallback_months": 6,
-    "residence_months": 0,
-    "movein_months": 32,
-    "deposit": 0.05,
-    "deposit_found": [
-     "5"
-    ],
-    "mid_interest": null,
-    "mid_loan": false,
-    "regulated": false,
-    "region_text": "",
-    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910310&pblancNo=2026910310&atchmnflSeqNo=2043036&atchmnflSn=3"
-   }
-  },
-  {
-   "key": "무순위:2026910309:2026910309",
-   "kind": "무순위",
-   "detail": {
-    "BSNS_MBY_NM": "(주)반도건설",
-    "CNTRCT_CNCLS_BGNDE": "2026-12-17",
-    "CNTRCT_CNCLS_ENDDE": "2026-12-17",
-    "GNRL_RCEPT_BGNDE": null,
-    "GNRL_RCEPT_ENDDE": null,
-    "HMPG_ADRES": "https://www.gy-bando.com",
-    "HOUSE_MANAGE_NO": "2026910309",
-    "HOUSE_NM": "계양신도시 카이브 유보라(AC4BL)",
-    "HOUSE_SECD": "04",
-    "HOUSE_SECD_NM": "무순위",
-    "HSSPLY_ADRES": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-    "HSSPLY_ZIP": "21013",
-    "MVN_PREARNGE_YM": "202908",
-    "NSPRC_NM": null,
-    "PBLANC_NO": "2026910309",
-    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-    "PRZWNER_PRESNATN_DE": "2026-12-14",
-    "RCRIT_PBLANC_DE": "2026-12-04",
-    "SPSPLY_RCEPT_BGNDE": null,
-    "SPSPLY_RCEPT_ENDDE": null,
-    "SUBSCRPT_AREA_CODE": "400",
-    "SUBSCRPT_AREA_CODE_NM": "인천",
-    "SUBSCRPT_RCEPT_BGNDE": "2026-12-09",
-    "SUBSCRPT_RCEPT_ENDDE": "2026-12-09",
-    "TOT_SUPLY_HSHLDCO": 176
-   },
-   "models": [
-    {
-     "HOUSE_MANAGE_NO": "2026910309",
-     "HOUSE_TY": "084.3473A",
-     "LTTOT_TOP_AMOUNT": "82200",
-     "MODEL_NO": "01",
-     "PBLANC_NO": "2026910309",
-     "SPSPLY_HSHLDCO": 0,
-     "SUPLY_AR": null,
-     "SUPLY_HSHLDCO": 157
-    },
-    {
-     "HOUSE_MANAGE_NO": "2026910309",
-     "HOUSE_TY": "084.9714E",
-     "LTTOT_TOP_AMOUNT": "81450",
-     "MODEL_NO": "02",
-     "PBLANC_NO": "2026910309",
-     "SPSPLY_HSHLDCO": 0,
-     "SUPLY_AR": null,
-     "SUPLY_HSHLDCO": 19
-    }
-   ],
-   "sido": "인천광역시",
-   "sigungu": "계양구",
-   "umd": "동양동",
-   "closed": true,
-   "rent": false,
-   "notes": [],
-   "types": [
-    {
-     "ty": "084.3473A",
-     "area": 84.3473,
-     "price": 82200,
-     "cmp": {
-      "method": "v2c",
-      "per": 982.718443271355,
-      "market": 82890,
-      "gain": 690,
-      "rate": 0.008394160583941606,
-      "scope": "분양가 × 예상 웃돈 +0.8%(주변 시세 ÷ 분양가 -19%)",
-      "range": [
-       76900,
-       85551
-      ],
-      "gap": -0.20760335611860797,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 66790,
-       "rate": -0.18746958637469585
-      },
-      "trend": -0.003953388512963341
-     },
-     "gen": 157,
-     "total": 157,
-     "first": 0,
-     "supply": 0.0,
-     "jeonse": {
-      "deposit": 44662,
-      "n": 23,
-      "scope": "같은 시·군·구"
-     }
-    },
-    {
-     "ty": "084.9714E",
-     "area": 84.9714,
-     "price": 81450,
-     "cmp": {
-      "method": "v2c",
-      "per": 968.1678488168192,
-      "market": 82267,
-      "gain": 817,
-      "rate": 0.010030693677102517,
-      "scope": "분양가 × 예상 웃돈 +1.0%(주변 시세 ÷ 분양가 -17%)",
-      "range": [
-       76322,
-       84908
-      ],
-      "gap": -0.1910654588167469,
-      "v1": {
-       "scope": "같은 시·군·구 분양권·입주권",
-       "market": 67284,
-       "rate": -0.17392265193370166
-      },
-      "trend": -0.003953388512963341
-     },
-     "gen": 19,
-     "total": 19,
-     "first": 0,
-     "supply": 0.0,
-     "jeonse": {
-      "deposit": 45022,
-      "n": 20,
-      "scope": "같은 시·군·구"
-     }
-    }
-   ],
-   "notice": {
-    "read": true,
-    "fetch_error": "",
-    "box": {
-     "재당첨제한": "없음 최초",
-     "전매제한": "최초 당첨자발표일(2026.11.11.)로부터 3년 무순위(사후)",
-     "거주의무기간": "없음",
-     "분양가상한제": "적용"
-    },
-    "resale_months": null,
-    "resale_fallback_months": 6,
-    "residence_months": 0,
-    "movein_months": 32,
-    "deposit": 0.05,
-    "deposit_found": [
-     "5"
-    ],
-    "mid_interest": null,
-    "mid_loan": false,
-    "regulated": false,
-    "region_text": "",
-    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910309&pblancNo=2026910309&atchmnflSeqNo=2043047&atchmnflSn=3"
    }
   }
  ],
