@@ -1,0 +1,29 @@
+{
+ "read": true,
+ "fetch_error": "",
+ "box": {
+  "해당지역": "서울특별시 2년 이상 계속 거주자 (’24.12.24. 이전부터 계속 거주)",
+  "기타지역": "서울특별시 2년 미만 거주자 경기도 및 인천광역시 거주자",
+  "주택유형": "민영주택",
+  "규제지역여부": "투기과열지구 / 청약과열지역",
+  "재당첨제한": "10년",
+  "전매제한": "3년 일반공급 1순위 접수일",
+  "거주의무기간": "3년 일반공급 2순위",
+  "분양가상한제": "적용",
+  "택지유형": "민간택지"
+ },
+ "resale_months": 36,
+ "resale_fallback_months": 36,
+ "residence_months": 36,
+ "movein_months": 11,
+ "deposit": 0.2,
+ "deposit_found": [
+  "10",
+  "20"
+ ],
+ "mid_interest": null,
+ "mid_loan": true,
+ "regulated": true,
+ "region_text": "서울특별시 2년 이상 계속 거주자 (’24.12.24. 이전부터 계속 거주)  서울특별시 2년 미만 거주자 경기도 및 인천광역시 거주자",
+ "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000608&pblancNo=2026000608&atchmnflSeqNo=2057047&atchmnflSn=10"
+}
