@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "generated_at": "2026-12-28T00:12:29+00:00",
- "today": "2026-12-28",
+ "generated_at": "2026-12-29T03:21:12+00:00",
+ "today": "2026-12-29",
  "lookback_days": 14,
  "market_method": "v2c: 분양가 × (1 + 예상 웃돈). 예상 웃돈의 로그 = 0.0287 + 0.098 × log(v1 주변 시세 ÷ 분양가, −0.5 ~ 0.3에서 자름)이고 주변 시세가 없으면 0.0131. 계수는 영남 2023-01-01 ~ 2025-06-30 공고의 공고 뒤 6 ~ 18개월 분양권 거래로 맞췄다. 같은 단지 거래가 있으면 v1",
  "market_error": {
@@ -30,6 +30,1362 @@
   ]
  },
  "notices": [
+  {
+   "key": "APT:2026000636:2026000636",
+   "kind": "APT",
+   "detail": {
+    "BSNS_MBY_NM": "엘지로 지역 주택조합",
+    "CNSTRCT_ENTRPS_NM": "(주)서희건설",
+    "CNTRCT_CNCLS_BGNDE": "2027-02-04",
+    "CNTRCT_CNCLS_ENDDE": "2027-02-06",
+    "GNRL_RNK1_CRSPAREA_ENDDE": "2027-01-08",
+    "GNRL_RNK1_CRSPAREA_RCPTDE": "2027-01-08",
+    "GNRL_RNK1_ETC_AREA_ENDDE": "2027-01-08",
+    "GNRL_RNK1_ETC_AREA_RCPTDE": "2027-01-08",
+    "GNRL_RNK1_ETC_GG_ENDDE": null,
+    "GNRL_RNK1_ETC_GG_RCPTDE": null,
+    "GNRL_RNK2_CRSPAREA_ENDDE": "2027-01-11",
+    "GNRL_RNK2_CRSPAREA_RCPTDE": "2027-01-11",
+    "GNRL_RNK2_ETC_AREA_ENDDE": "2027-01-11",
+    "GNRL_RNK2_ETC_AREA_RCPTDE": "2027-01-11",
+    "GNRL_RNK2_ETC_GG_ENDDE": null,
+    "GNRL_RNK2_ETC_GG_RCPTDE": null,
+    "HMPG_ADRES": "https://starhills-jinwi.com",
+    "HOUSE_DTL_SECD": "01",
+    "HOUSE_DTL_SECD_NM": "민영",
+    "HOUSE_MANAGE_NO": "2026000636",
+    "HOUSE_NM": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+    "HOUSE_SECD": "01",
+    "HOUSE_SECD_NM": "APT",
+    "HSSPLY_ADRES": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+    "HSSPLY_ZIP": "17707",
+    "IMPRMN_BSNS_AT": "N",
+    "LRSCL_BLDLND_AT": "N",
+    "MDAT_TRGET_AREA_SECD": "N",
+    "MVN_PREARNGE_YM": "202702",
+    "NPLN_PRVOPR_PUBLIC_HOUSE_AT": "N",
+    "NSPRC_NM": null,
+    "PARCPRC_ULS_AT": "N",
+    "PBLANC_NO": "2026000636",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+    "PRZWNER_PRESNATN_DE": "2027-01-18",
+    "PUBLIC_HOUSE_EARTH_AT": "N",
+    "PUBLIC_HOUSE_SPCLW_APPLC_AT": "N",
+    "RCEPT_BGNDE": "2027-01-07",
+    "RCEPT_ENDDE": "2027-01-11",
+    "RCRIT_PBLANC_DE": "2026-12-28",
+    "RENT_SECD": "0",
+    "RENT_SECD_NM": "분양주택",
+    "SPECLT_RDN_EARTH_AT": "N",
+    "SPSPLY_RCEPT_BGNDE": "2027-01-07",
+    "SPSPLY_RCEPT_ENDDE": "2027-01-07",
+    "SUBSCRPT_AREA_CODE": "410",
+    "SUBSCRPT_AREA_CODE_NM": "경기",
+    "TOT_SUPLY_HSHLDCO": 52
+   },
+   "models": [
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "059.7537A",
+     "INSTT_RECOMEND_HSHLDCO": 1,
+     "LFE_FRST_HSHLDCO": 1,
+     "LTTOT_TOP_AMOUNT": "49400",
+     "MNYCH_HSHLDCO": 1,
+     "MODEL_NO": "01",
+     "NWBB_HSHLDCO": 1,
+     "NWWDS_HSHLDCO": 1,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 5,
+     "SUPLY_AR": "79.3049",
+     "SUPLY_HSHLDCO": 4,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "059.7718B",
+     "INSTT_RECOMEND_HSHLDCO": 1,
+     "LFE_FRST_HSHLDCO": 1,
+     "LTTOT_TOP_AMOUNT": "49300",
+     "MNYCH_HSHLDCO": 1,
+     "MODEL_NO": "02",
+     "NWBB_HSHLDCO": 1,
+     "NWWDS_HSHLDCO": 2,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 6,
+     "SUPLY_AR": "79.1417",
+     "SUPLY_HSHLDCO": 4,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "071.7849A",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "53100",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "03",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "94.1420",
+     "SUPLY_HSHLDCO": 1,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "071.7007B",
+     "INSTT_RECOMEND_HSHLDCO": 2,
+     "LFE_FRST_HSHLDCO": 1,
+     "LTTOT_TOP_AMOUNT": "58500",
+     "MNYCH_HSHLDCO": 1,
+     "MODEL_NO": "04",
+     "NWBB_HSHLDCO": 1,
+     "NWWDS_HSHLDCO": 2,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 1,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 8,
+     "SUPLY_AR": "93.8458",
+     "SUPLY_HSHLDCO": 6,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "071.8200C",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "58600",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "05",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "94.1507",
+     "SUPLY_HSHLDCO": 2,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "071.4998D",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "57800",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "06",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "94.6473",
+     "SUPLY_HSHLDCO": 3,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "084.8277A",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "64100",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "07",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 1,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 1,
+     "SUPLY_AR": "110.3695",
+     "SUPLY_HSHLDCO": 3,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "084.7233B",
+     "INSTT_RECOMEND_HSHLDCO": 1,
+     "LFE_FRST_HSHLDCO": 1,
+     "LTTOT_TOP_AMOUNT": "66000",
+     "MNYCH_HSHLDCO": 1,
+     "MODEL_NO": "08",
+     "NWBB_HSHLDCO": 1,
+     "NWWDS_HSHLDCO": 1,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 5,
+     "SUPLY_AR": "110.2712",
+     "SUPLY_HSHLDCO": 3,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    },
+    {
+     "ETC_HSHLDCO": 0,
+     "HOUSE_MANAGE_NO": "2026000636",
+     "HOUSE_TY": "084.7927C",
+     "INSTT_RECOMEND_HSHLDCO": 0,
+     "LFE_FRST_HSHLDCO": 0,
+     "LTTOT_TOP_AMOUNT": "62700",
+     "MNYCH_HSHLDCO": 0,
+     "MODEL_NO": "09",
+     "NWBB_HSHLDCO": 0,
+     "NWWDS_HSHLDCO": 0,
+     "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+     "PBLANC_NO": "2026000636",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": "111.2038",
+     "SUPLY_HSHLDCO": 1,
+     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+     "YGMN_HSHLDCO": 0
+    }
+   ],
+   "sido": "경기도",
+   "sigungu": "평택시",
+   "umd": "진위면",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "059.7537A",
+     "area": 59.7537,
+     "price": 49400,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 32670,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-18"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 35760,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-16"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 44872,
+        "floor": "2",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-15"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 34670,
+        "floor": "26",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-12"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 34000,
+        "floor": "19",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 37520,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 45558,
+        "floor": "18",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-09"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 45568,
+        "floor": "21",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 45877,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 46777,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-07"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       577.4119426914149,
+       763.8899348492228
+      ],
+      "per": 689.2213384907265,
+      "market": 41184,
+      "gain": -8216,
+      "rate": -0.16631578947368422,
+      "months": 6,
+      "trend": 0.24293989862418552,
+      "method": "v1",
+      "range": [
+       34502,
+       45645
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 10,
+        "per": 689.2
+       }
+      ]
+     },
+     "gen": 4,
+     "total": 9,
+     "first": 1,
+     "supply": 79.3049,
+     "jeonse": {
+      "deposit": 23418,
+      "n": 265,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "059.7718B",
+     "area": 59.7718,
+     "price": 49300,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 32670,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-18"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 35760,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-16"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 44872,
+        "floor": "2",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-15"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 34670,
+        "floor": "26",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-12"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 34000,
+        "floor": "19",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 37520,
+        "floor": "24",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7718,
+        "price": 45558,
+        "floor": "18",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-09"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 45568,
+        "floor": "21",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 45877,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 59.7537,
+        "price": 46777,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-07"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       577.4119426914149,
+       763.8899348492228
+      ],
+      "per": 689.2213384907265,
+      "market": 41196,
+      "gain": -8104,
+      "rate": -0.1643813387423935,
+      "months": 6,
+      "trend": 0.24293989862418552,
+      "method": "v1",
+      "range": [
+       34513,
+       45659
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 10,
+        "per": 689.2
+       }
+      ]
+     },
+     "gen": 4,
+     "total": 10,
+     "first": 1,
+     "supply": 79.1417,
+     "jeonse": {
+      "deposit": 23425,
+      "n": 265,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "071.7849A",
+     "area": 71.7849,
+     "price": 53100,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 54154,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 42960,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 55708,
+        "floor": "14",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 53870,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 42400,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-07"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 40500,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-05"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 41970,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 39173,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-22"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 38414,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-08"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       555.2738821474328,
+       753.9185465555611
+      ],
+      "per": 593.0086517724526,
+      "market": 42569,
+      "gain": -10531,
+      "rate": -0.19832391713747646,
+      "months": 6,
+      "trend": 0.09844559585492219,
+      "method": "v1",
+      "range": [
+       39860,
+       54120
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 9,
+        "per": 593.0
+       }
+      ]
+     },
+     "gen": 1,
+     "total": 1,
+     "first": 0,
+     "supply": 94.142,
+     "jeonse": {
+      "deposit": 29801,
+      "n": 82,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "071.7007B",
+     "area": 71.7007,
+     "price": 58500,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 54154,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 42960,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 55708,
+        "floor": "14",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 53870,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 42400,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-07"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 40500,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-05"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 41970,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 39173,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-22"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 38414,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-08"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       555.2738821474328,
+       753.9185465555611
+      ],
+      "per": 593.0086517724526,
+      "market": 42519,
+      "gain": -15981,
+      "rate": -0.2731794871794872,
+      "months": 6,
+      "trend": 0.09844559585492219,
+      "method": "v1",
+      "range": [
+       39814,
+       54056
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 9,
+        "per": 593.0
+       }
+      ]
+     },
+     "gen": 6,
+     "total": 14,
+     "first": 1,
+     "supply": 93.8458,
+     "jeonse": {
+      "deposit": 29766,
+      "n": 82,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "071.8200C",
+     "area": 71.82,
+     "price": 58600,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 54154,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 42960,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 55708,
+        "floor": "14",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 53870,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 42400,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-07"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 40500,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-05"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 41970,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 39173,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-22"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 38414,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-08"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       555.2738821474328,
+       753.9185465555611
+      ],
+      "per": 593.0086517724526,
+      "market": 42590,
+      "gain": -16010,
+      "rate": -0.27320819112627986,
+      "months": 6,
+      "trend": 0.09844559585492219,
+      "method": "v1",
+      "range": [
+       39880,
+       54146
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 9,
+        "per": 593.0
+       }
+      ]
+     },
+     "gen": 2,
+     "total": 2,
+     "first": 0,
+     "supply": 94.1507,
+     "jeonse": {
+      "deposit": 29815,
+      "n": 82,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "071.4998D",
+     "area": 71.4998,
+     "price": 57800,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 54154,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 42960,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-10"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 55708,
+        "floor": "14",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 53870,
+        "floor": "10",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-03"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 42400,
+        "floor": "25",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-07"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 40500,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-05"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.4998,
+        "price": 41970,
+        "floor": "13",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7849,
+        "price": 39173,
+        "floor": "5",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-22"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 71.7007,
+        "price": 38414,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-10-08"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       555.2738821474328,
+       753.9185465555611
+      ],
+      "per": 593.0086517724526,
+      "market": 42400,
+      "gain": -15400,
+      "rate": -0.2664359861591695,
+      "months": 6,
+      "trend": 0.09844559585492219,
+      "method": "v1",
+      "range": [
+       39702,
+       53905
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 9,
+        "per": 593.0
+       }
+      ]
+     },
+     "gen": 3,
+     "total": 3,
+     "first": 0,
+     "supply": 94.6473,
+     "jeonse": {
+      "deposit": 29682,
+      "n": 82,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.8277A",
+     "area": 84.8277,
+     "price": 64100,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 39300,
+        "floor": "1",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 79.1417,
+        "price": 45872,
+        "floor": "20",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 38400,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       453.24013583040323,
+       579.618582870977
+      ],
+      "per": 463.8629515139283,
+      "market": 39348,
+      "gain": -24752,
+      "rate": -0.38614664586583464,
+      "months": 6,
+      "trend": null,
+      "method": "v1",
+      "range": [
+       38447,
+       49168
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 3,
+        "per": 463.9
+       }
+      ]
+     },
+     "gen": 3,
+     "total": 4,
+     "first": 0,
+     "supply": 110.3695,
+     "jeonse": {
+      "deposit": 29942,
+      "n": 448,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.7233B",
+     "area": 84.7233,
+     "price": 66000,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 39300,
+        "floor": "1",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 79.1417,
+        "price": 45872,
+        "floor": "20",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 38400,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       453.24013583040323,
+       579.618582870977
+      ],
+      "per": 463.8629515139283,
+      "market": 39300,
+      "gain": -26700,
+      "rate": -0.40454545454545454,
+      "months": 6,
+      "trend": null,
+      "method": "v1",
+      "range": [
+       38400,
+       49107
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 3,
+        "per": 463.9
+       }
+      ]
+     },
+     "gen": 3,
+     "total": 8,
+     "first": 1,
+     "supply": 110.2712,
+     "jeonse": {
+      "deposit": 29905,
+      "n": 448,
+      "scope": "같은 시·군·구"
+     }
+    },
+    {
+     "ty": "084.7927C",
+     "area": 84.7927,
+     "price": 62700,
+     "cmp": {
+      "scope": "같은 단지",
+      "trades": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 39300,
+        "floor": "1",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-14"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 79.1417,
+        "price": 45872,
+        "floor": "20",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-12-08"
+       },
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "umd": "진위면 갈곶리",
+        "jibun": "239-60",
+        "area": 84.7233,
+        "price": 38400,
+        "floor": "23",
+        "built": 2026,
+        "kind": "분양권",
+        "date": "2026-11-01"
+       }
+      ],
+      "tier": 0,
+      "q": [
+       453.24013583040323,
+       579.618582870977
+      ],
+      "per": 463.8629515139283,
+      "market": 39332,
+      "gain": -23368,
+      "rate": -0.37269537480063797,
+      "months": 6,
+      "trend": null,
+      "method": "v1",
+      "range": [
+       38431,
+       49147
+      ],
+      "comps": [
+       {
+        "apt": "진위역 서희스타힐스 더 파크뷰",
+        "n": 3,
+        "per": 463.9
+       }
+      ]
+     },
+     "gen": 1,
+     "total": 1,
+     "first": 0,
+     "supply": 111.2038,
+     "jeonse": {
+      "deposit": 29929,
+      "n": 448,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "해당지역": "경기도 평택시 6개월 이상 계속 거주자 (2026.06.28.이전부터 계속 거주)",
+     "주택유형": "민영",
+     "기타지역": "경기도 평택시 6개월 미만 거주자 및 전국 거주자",
+     "규제지역여부": "비규제지역",
+     "재당첨제한": "없음",
+     "전매제한": "6개월",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용",
+     "택지유형": "민간택지"
+    },
+    "resale_months": 6,
+    "resale_fallback_months": 6,
+    "residence_months": 0,
+    "movein_months": 1,
+    "deposit": 0.1,
+    "deposit_found": [
+     "10"
+    ],
+    "mid_interest": "이자후불",
+    "mid_loan": true,
+    "regulated": false,
+    "region_text": "경기도 평택시 6개월 이상 계속 거주자 (2026.06.28.이전부터 계속 거주)  경기도 평택시 6개월 미만 거주자 및 전국 거주자",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000636&pblancNo=2026000636&atchmnflSeqNo=2062088&atchmnflSn=8"
+   }
+  },
   {
    "key": "APT:2026000652:2026000652",
    "kind": "APT",
@@ -1029,7 +2385,7 @@
      "supply": 81.41,
      "jeonse": {
       "deposit": 160527,
-      "n": 18,
+      "n": 19,
       "scope": "같은 읍·면·동"
      }
     },
@@ -1062,7 +2418,7 @@
      "supply": 81.34,
      "jeonse": {
       "deposit": 160553,
-      "n": 18,
+      "n": 19,
       "scope": "같은 읍·면·동"
      }
     },
@@ -2252,7 +3608,7 @@
      "supply": 73.6628,
      "jeonse": {
       "deposit": 60851,
-      "n": 17,
+      "n": 18,
       "scope": "같은 시·군·구"
      }
     },
@@ -2284,8 +3640,8 @@
      "first": 0,
      "supply": 76.3483,
      "jeonse": {
-      "deposit": 62066,
-      "n": 87,
+      "deposit": 62303,
+      "n": 92,
       "scope": "같은 시·군·구"
      }
     },
@@ -2317,8 +3673,8 @@
      "first": 1,
      "supply": 79.7317,
      "jeonse": {
-      "deposit": 66183,
-      "n": 84,
+      "deposit": 66308,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     },
@@ -2350,8 +3706,8 @@
      "first": 0,
      "supply": 79.7282,
      "jeonse": {
-      "deposit": 66071,
-      "n": 84,
+      "deposit": 66196,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     },
@@ -2383,8 +3739,8 @@
      "first": 0,
      "supply": 79.221,
      "jeonse": {
-      "deposit": 65700,
-      "n": 84,
+      "deposit": 65824,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     },
@@ -2416,8 +3772,8 @@
      "first": 0,
      "supply": 82.5001,
      "jeonse": {
-      "deposit": 66969,
-      "n": 84,
+      "deposit": 67096,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     },
@@ -2449,8 +3805,8 @@
      "first": 1,
      "supply": 82.4706,
      "jeonse": {
-      "deposit": 66958,
-      "n": 84,
+      "deposit": 67084,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     },
@@ -2482,8 +3838,8 @@
      "first": 1,
      "supply": 80.1183,
      "jeonse": {
-      "deposit": 66442,
-      "n": 84,
+      "deposit": 66567,
+      "n": 89,
       "scope": "같은 시·군·구"
      }
     }
@@ -3122,20 +4478,20 @@
      "price": 55200,
      "cmp": {
       "method": "v2c",
-      "per": 667.4273907726208,
-      "market": 56716,
-      "gain": 1516,
-      "rate": 0.02746376811594203,
-      "scope": "분양가 × 예상 웃돈 +2.7%(주변 시세 ÷ 분양가 -2%)",
+      "per": 667.6522852265631,
+      "market": 56735,
+      "gain": 1535,
+      "rate": 0.027807971014492755,
+      "scope": "분양가 × 예상 웃돈 +2.8%(주변 시세 ÷ 분양가 -1%)",
       "range": [
-       52618,
-       58537
+       52636,
+       58557
       ],
-      "gap": -0.01636187526558378,
+      "gap": -0.012924115812393697,
       "v1": {
        "scope": "같은 읍·면·동 분양권·입주권",
-       "market": 54304,
-       "rate": -0.016231884057971015
+       "market": 54491,
+       "rate": -0.012844202898550724
       },
       "trend": null
      },
@@ -3144,8 +4500,8 @@
      "first": 13,
      "supply": 109.9872,
      "jeonse": {
-      "deposit": 48993,
-      "n": 17,
+      "deposit": 49010,
+      "n": 18,
       "scope": "같은 시·군·구"
      }
     },
@@ -3155,20 +4511,20 @@
      "price": 53600,
      "cmp": {
       "method": "v2c",
-      "per": 650.4330428693539,
-      "market": 55227,
-      "gain": 1627,
-      "rate": 0.0303544776119403,
-      "scope": "분양가 × 예상 웃돈 +3.0%(주변 시세 ÷ 분양가 +1%)",
+      "per": 650.6522109556873,
+      "market": 55245,
+      "gain": 1645,
+      "rate": 0.030690298507462688,
+      "scope": "분양가 × 예상 웃돈 +3.1%(주변 시세 ÷ 분양가 +2%)",
       "range": [
-       51236,
-       57000
+       51254,
+       57019
       ],
-      "gap": 0.012232632080462916,
+      "gap": 0.015670391533653023,
       "v1": {
        "scope": "같은 읍·면·동 분양권·입주권",
-       "market": 54260,
-       "rate": 0.012313432835820896
+       "market": 54447,
+       "rate": 0.015802238805970148
       },
       "trend": null
      },
@@ -3177,8 +4533,8 @@
      "first": 18,
      "supply": 109.6606,
      "jeonse": {
-      "deposit": 48953,
-      "n": 17,
+      "deposit": 48970,
+      "n": 18,
       "scope": "같은 시·군·구"
      }
     },
@@ -3188,20 +4544,20 @@
      "price": 55800,
      "cmp": {
       "method": "v2c",
-      "per": 674.1028468636298,
-      "market": 57271,
-      "gain": 1471,
-      "rate": 0.02636200716845878,
-      "scope": "분양가 × 예상 웃돈 +2.6%(주변 시세 ÷ 분양가 -3%)",
+      "per": 674.3299906604566,
+      "market": 57290,
+      "gain": 1490,
+      "rate": 0.026702508960573478,
+      "scope": "분양가 × 예상 웃돈 +2.7%(주변 시세 ÷ 분양가 -2%)",
       "range": [
-       53133,
-       59109
+       53150,
+       59129
       ],
-      "gap": -0.027395228445445514,
+      "gap": -0.023957468992255412,
       "v1": {
        "scope": "같은 읍·면·동 분양권·입주권",
-       "market": 54292,
-       "rate": -0.027025089605734767
+       "market": 54479,
+       "rate": -0.023673835125448028
       },
       "trend": null
      },
@@ -3210,8 +4566,8 @@
      "first": 9,
      "supply": 110.0149,
      "jeonse": {
-      "deposit": 48982,
-      "n": 17,
+      "deposit": 48999,
+      "n": 18,
       "scope": "같은 시·군·구"
      }
     },
@@ -3243,8 +4599,8 @@
      "first": 0,
      "supply": 120.2592,
      "jeonse": {
-      "deposit": 53986,
-      "n": 17,
+      "deposit": 54005,
+      "n": 18,
       "scope": "같은 시·군·구"
      }
     },
@@ -3254,20 +4610,20 @@
      "price": 55700,
      "cmp": {
       "method": "v2c",
-      "per": 591.1326610217831,
-      "market": 57990,
-      "gain": 2290,
-      "rate": 0.04111310592459605,
+      "per": 591.3318474184547,
+      "market": 58009,
+      "gain": 2309,
+      "rate": 0.04145421903052065,
       "scope": "분양가 × 예상 웃돈 +4.1%(주변 시세 ÷ 분양가 +13%)",
       "range": [
-       53800,
-       59851
+       53818,
+       59872
       ],
-      "gap": 0.11821700005391435,
+      "gap": 0.12165475950710437,
       "v1": {
        "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
-       "market": 62690,
-       "rate": 0.12549371633752243
+       "market": 62906,
+       "rate": 0.12937163375224417
       },
       "trend": null
      },
@@ -3283,20 +4639,20 @@
      "price": 56300,
      "cmp": {
       "method": "v2c",
-      "per": 596.9770299862827,
-      "market": 58552,
-      "gain": 2252,
-      "rate": 0.04,
-      "scope": "분양가 × 예상 웃돈 +4.0%(주변 시세 ÷ 분양가 +11%)",
+      "per": 597.1781856850612,
+      "market": 58571,
+      "gain": 2271,
+      "rate": 0.04033747779751332,
+      "scope": "분양가 × 예상 웃돈 +4.0%(주변 시세 ÷ 분양가 +12%)",
       "range": [
-       54321,
-       60432
+       54339,
+       60452
       ],
-      "gap": 0.10730993135460258,
+      "gap": 0.11074769080779275,
       "v1": {
        "scope": "같은 읍·면·동 분양권·입주권(다른 주택형 평단 적용)",
-       "market": 62678,
-       "rate": 0.11328596802841918
+       "market": 62893,
+       "rate": 0.11710479573712256
       },
       "trend": null
      },
@@ -3521,8 +4877,8 @@
      "first": 27,
      "supply": 109.1755,
      "jeonse": {
-      "deposit": 31032,
-      "n": 64,
+      "deposit": 31117,
+      "n": 65,
       "scope": "같은 읍·면·동"
      }
     },
@@ -3554,8 +4910,8 @@
      "first": 20,
      "supply": 109.1732,
      "jeonse": {
-      "deposit": 31113,
-      "n": 64,
+      "deposit": 31198,
+      "n": 65,
       "scope": "같은 읍·면·동"
      }
     },
@@ -3587,8 +4943,8 @@
      "first": 10,
      "supply": 110.1907,
      "jeonse": {
-      "deposit": 31039,
-      "n": 64,
+      "deposit": 31124,
+      "n": 65,
       "scope": "같은 읍·면·동"
      }
     },
@@ -3620,8 +4976,8 @@
      "first": 3,
      "supply": 110.678,
      "jeonse": {
-      "deposit": 31079,
-      "n": 64,
+      "deposit": 31165,
+      "n": 65,
       "scope": "같은 읍·면·동"
      }
     },
@@ -4028,8 +5384,8 @@
      "first": 16,
      "supply": 111.9166,
      "jeonse": {
-      "deposit": 35784,
-      "n": 638,
+      "deposit": 35799,
+      "n": 647,
       "scope": "같은 시·군·구"
      }
     },
@@ -4061,8 +5417,8 @@
      "first": 15,
      "supply": 112.2394,
      "jeonse": {
-      "deposit": 35744,
-      "n": 627,
+      "deposit": 35844,
+      "n": 636,
       "scope": "같은 시·군·구"
      }
     },
@@ -4094,8 +5450,8 @@
      "first": 11,
      "supply": 113.1594,
      "jeonse": {
-      "deposit": 35672,
-      "n": 630,
+      "deposit": 35835,
+      "n": 639,
       "scope": "같은 시·군·구"
      }
     }
@@ -4590,30 +5946,30 @@
      "price": 57936,
      "cmp": {
       "method": "v2c",
-      "per": 705.7132590386854,
-      "market": 59964,
-      "gain": 2028,
-      "rate": 0.03500414250207125,
-      "scope": "분양가 × 예상 웃돈 +3.5%(주변 시세 ÷ 분양가 +6%)",
+      "per": 701.534451306767,
+      "market": 59609,
+      "gain": 1673,
+      "rate": 0.028876691521679095,
+      "scope": "분양가 × 예상 웃돈 +2.9%(주변 시세 ÷ 분양가 -0%)",
       "range": [
-       55632,
-       61890
+       55302,
+       61523
       ],
-      "gap": 0.05829619726675424,
+      "gap": -0.002305813658253144,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.06003175918254626
+       "market": 57803,
+       "rate": -0.002295636564484949
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 127,
      "total": 515,
      "first": 78,
      "supply": 109.6825,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     },
@@ -4623,30 +5979,30 @@
      "price": 57261,
      "cmp": {
       "method": "v2c",
-      "per": 698.2926593098506,
-      "market": 59334,
-      "gain": 2073,
-      "rate": 0.03620265101901818,
-      "scope": "분양가 × 예상 웃돈 +3.6%(주변 시세 ÷ 분양가 +7%)",
+      "per": 694.1577918881435,
+      "market": 58983,
+      "gain": 1722,
+      "rate": 0.030072824435479647,
+      "scope": "분양가 × 예상 웃돈 +3.0%(주변 시세 ÷ 분양가 +1%)",
       "range": [
-       55047,
-       61239
+       54721,
+       60876
       ],
-      "gap": 0.07001538657417482,
+      "gap": 0.009413375649167235,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.07252754929183912
+       "market": 57803,
+       "rate": 0.009465430223013918
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 41,
      "total": 159,
      "first": 23,
      "supply": 109.9725,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     },
@@ -4656,30 +6012,30 @@
      "price": 57267,
      "cmp": {
       "method": "v2c",
-      "per": 698.3586578161512,
-      "market": 59340,
-      "gain": 2073,
-      "rate": 0.0361988579810362,
-      "scope": "분양가 × 예상 웃돈 +3.6%(주변 시세 ÷ 분양가 +7%)",
+      "per": 694.2233995911469,
+      "market": 58988,
+      "gain": 1721,
+      "rate": 0.030052211570363387,
+      "scope": "분양가 × 예상 웃돈 +3.0%(주변 시세 ÷ 분양가 +1%)",
       "range": [
-       55052,
-       61245
+       54726,
+       60882
       ],
-      "gap": 0.06991060870316511,
+      "gap": 0.00930859777815765,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.07241517802573909
+       "market": 57803,
+       "rate": 0.009359666125342694
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 21,
      "total": 79,
      "first": 11,
      "supply": 110.0425,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     }
@@ -4862,7 +6218,7 @@
      "supply": 81.0218,
      "jeonse": {
       "deposit": 27141,
-      "n": 55,
+      "n": 57,
       "scope": "같은 읍·면·동"
      }
     },
@@ -4895,7 +6251,7 @@
      "supply": 81.5628,
      "jeonse": {
       "deposit": 27304,
-      "n": 55,
+      "n": 57,
       "scope": "같은 읍·면·동"
      }
     },
@@ -4928,7 +6284,7 @@
      "supply": 81.1276,
      "jeonse": {
       "deposit": 27150,
-      "n": 55,
+      "n": 57,
       "scope": "같은 읍·면·동"
      }
     }
@@ -5088,30 +6444,30 @@
      "price": 57146,
      "cmp": {
       "method": "v2c",
-      "per": 697.0275568676022,
-      "market": 59226,
-      "gain": 2080,
-      "rate": 0.03639799811010395,
-      "scope": "분양가 × 예상 웃돈 +3.6%(주변 시세 ÷ 분양가 +7%)",
+      "per": 692.9001806185485,
+      "market": 58876,
+      "gain": 1730,
+      "rate": 0.03027333496657684,
+      "scope": "분양가 × 예상 웃돈 +3.0%(주변 시세 ÷ 분양가 +1%)",
       "range": [
-       54947,
-       61128
+       54622,
+       60766
       ],
-      "gap": 0.07202575374981558,
+      "gap": 0.011423742824807953,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.07468589227592483
+       "market": 57803,
+       "rate": 0.011496867672278024
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 116,
      "total": 462,
      "first": 70,
      "supply": 110.7078,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     },
@@ -5121,30 +6477,30 @@
      "price": 56578,
      "cmp": {
       "method": "v2c",
-      "per": 690.775380477941,
-      "market": 58695,
-      "gain": 2117,
-      "rate": 0.03741737070946304,
-      "scope": "분양가 × 예상 웃돈 +3.7%(주변 시세 ÷ 분양가 +9%)",
+      "per": 686.6850258417078,
+      "market": 58348,
+      "gain": 1770,
+      "rate": 0.03128424475944713,
+      "scope": "분양가 × 예상 웃돈 +3.1%(주변 시세 ÷ 분양가 +2%)",
       "range": [
-       54454,
-       60580
+       54132,
+       60221
       ],
-      "gap": 0.08201493322094895,
+      "gap": 0.021412922295941373,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.08547491958004878
+       "market": 57803,
+       "rate": 0.021651525327865954
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 36,
      "total": 153,
      "first": 22,
      "supply": 111.1178,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     },
@@ -5154,30 +6510,30 @@
      "price": 56657,
      "cmp": {
       "method": "v2c",
-      "per": 691.6453282665469,
-      "market": 58769,
-      "gain": 2112,
-      "rate": 0.037276947243941615,
-      "scope": "분양가 × 예상 웃돈 +3.7%(주변 시세 ÷ 분양가 +8%)",
+      "per": 687.5498223248808,
+      "market": 58421,
+      "gain": 1764,
+      "rate": 0.03113472298215578,
+      "scope": "분양가 × 예상 웃돈 +3.1%(주변 시세 ÷ 분양가 +2%)",
       "range": [
-       54523,
-       60656
+       54200,
+       60297
       ],
-      "gap": 0.08061960469500956,
+      "gap": 0.020017593770002198,
       "v1": {
        "scope": "같은 읍·면·동, 5년 이내 단지",
-       "market": 61414,
-       "rate": 0.0839613816474575
+       "market": 57803,
+       "rate": 0.02022697989657059
       },
-      "trend": -0.09082927233012661
+      "trend": -0.14429055523492207
      },
      "gen": 27,
      "total": 75,
      "first": 11,
      "supply": 111.1278,
      "jeonse": {
-      "deposit": 34902,
-      "n": 154,
+      "deposit": 34992,
+      "n": 156,
       "scope": "같은 읍·면·동"
      }
     }
@@ -5745,8 +7101,8 @@
      "first": 9,
      "supply": 113.7808,
      "jeonse": {
-      "deposit": 22118,
-      "n": 114,
+      "deposit": 22101,
+      "n": 115,
       "scope": "같은 시·군·구"
      }
     },
@@ -5778,8 +7134,8 @@
      "first": 3,
      "supply": 113.1912,
      "jeonse": {
-      "deposit": 22128,
-      "n": 114,
+      "deposit": 22112,
+      "n": 115,
       "scope": "같은 시·군·구"
      }
     }
@@ -5812,6 +7168,221 @@
     "regulated": false,
     "region_text": "입주자 모집공고일 현재 익산시 거주자 (모집공고일 2026.12.16.)  익산시를 제외한 전북특별자치도 거주자",
     "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000634&pblancNo=2026000634&atchmnflSeqNo=2053091&atchmnflSn=4"
+   }
+  },
+  {
+   "key": "무순위:2026910329:2026910329",
+   "kind": "무순위",
+   "detail": {
+    "BSNS_MBY_NM": "지엠파크 주식회사",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-14",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-14",
+    "GNRL_RCEPT_BGNDE": null,
+    "GNRL_RCEPT_ENDDE": null,
+    "HMPG_ADRES": "https://구미파크원데시앙.com",
+    "HOUSE_MANAGE_NO": "2026910329",
+    "HOUSE_NM": "구미 파크원 데시앙",
+    "HOUSE_SECD": "04",
+    "HOUSE_SECD_NM": "무순위",
+    "HSSPLY_ADRES": "경상북도 구미시 도량동 산40-4번지 일원",
+    "HSSPLY_ZIP": "39196",
+    "MVN_PREARNGE_YM": "203002",
+    "NSPRC_NM": null,
+    "PBLANC_NO": "2026910329",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+    "PRZWNER_PRESNATN_DE": "2027-01-07",
+    "RCRIT_PBLANC_DE": "2026-12-28",
+    "SPSPLY_RCEPT_BGNDE": null,
+    "SPSPLY_RCEPT_ENDDE": null,
+    "SUBSCRPT_AREA_CODE": "712",
+    "SUBSCRPT_AREA_CODE_NM": "경북",
+    "SUBSCRPT_RCEPT_BGNDE": "2027-01-04",
+    "SUBSCRPT_RCEPT_ENDDE": "2027-01-04",
+    "TOT_SUPLY_HSHLDCO": 217
+   },
+   "models": [
+    {
+     "HOUSE_MANAGE_NO": "2026910329",
+     "HOUSE_TY": "098.9841A",
+     "LTTOT_TOP_AMOUNT": "59800",
+     "MODEL_NO": "01",
+     "PBLANC_NO": "2026910329",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": null,
+     "SUPLY_HSHLDCO": 217
+    }
+   ],
+   "sido": "경상북도",
+   "sigungu": "구미시",
+   "umd": "도량동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "098.9841A",
+     "area": 98.9841,
+     "price": 59800,
+     "cmp": {
+      "method": "v2c",
+      "per": 621.2658941849598,
+      "market": 61495,
+      "gain": 1695,
+      "rate": 0.02834448160535117,
+      "scope": "분양가 × 예상 웃돈 +2.8%(주변 시세 ÷ 분양가 -1%)",
+      "range": [
+       57052,
+       63470
+      ],
+      "gap": -0.007577015087373069,
+      "v1": {
+       "scope": "같은 시·군·구, 5년 이내 단지",
+       "market": 59349,
+       "rate": -0.00754180602006689
+      },
+      "trend": 0.10057540020006428
+     },
+     "gen": 217,
+     "total": 217,
+     "first": 0,
+     "supply": 0.0,
+     "jeonse": {
+      "deposit": 36468,
+      "n": 5,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "재당첨제한": "없음 최초",
+     "전매제한": "없음 무순위(사후)",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용"
+    },
+    "resale_months": 0,
+    "resale_fallback_months": 0,
+    "residence_months": 0,
+    "movein_months": 37,
+    "deposit": 0.05,
+    "deposit_found": [
+     "10",
+     "5"
+    ],
+    "mid_interest": null,
+    "mid_loan": false,
+    "regulated": false,
+    "region_text": "",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910329&pblancNo=2026910329&atchmnflSeqNo=2065005&atchmnflSn=2"
+   }
+  },
+  {
+   "key": "무순위:2026910322:2026910322",
+   "kind": "무순위",
+   "detail": {
+    "BSNS_MBY_NM": "황학동청계지역주택조합",
+    "CNTRCT_CNCLS_BGNDE": "2027-01-14",
+    "CNTRCT_CNCLS_ENDDE": "2027-01-17",
+    "GNRL_RCEPT_BGNDE": null,
+    "GNRL_RCEPT_ENDDE": null,
+    "HMPG_ADRES": "https://청계노르웨이숲.com",
+    "HOUSE_MANAGE_NO": "2026910322",
+    "HOUSE_NM": "청계 노르웨이숲(15차)",
+    "HOUSE_SECD": "04",
+    "HOUSE_SECD_NM": "무순위",
+    "HSSPLY_ADRES": "서울특별시 중구 황학동 1756번지 일원",
+    "HSSPLY_ZIP": "04574",
+    "MVN_PREARNGE_YM": "202807",
+    "NSPRC_NM": null,
+    "PBLANC_NO": "2026910322",
+    "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+    "PRZWNER_PRESNATN_DE": "2027-01-08",
+    "RCRIT_PBLANC_DE": "2026-12-28",
+    "SPSPLY_RCEPT_BGNDE": null,
+    "SPSPLY_RCEPT_ENDDE": null,
+    "SUBSCRPT_AREA_CODE": "100",
+    "SUBSCRPT_AREA_CODE_NM": "서울",
+    "SUBSCRPT_RCEPT_BGNDE": "2027-01-04",
+    "SUBSCRPT_RCEPT_ENDDE": "2027-01-05",
+    "TOT_SUPLY_HSHLDCO": 10
+   },
+   "models": [
+    {
+     "HOUSE_MANAGE_NO": "2026910322",
+     "HOUSE_TY": "039.6950 ",
+     "LTTOT_TOP_AMOUNT": "74826",
+     "MODEL_NO": "01",
+     "PBLANC_NO": "2026910322",
+     "SPSPLY_HSHLDCO": 0,
+     "SUPLY_AR": null,
+     "SUPLY_HSHLDCO": 10
+    }
+   ],
+   "sido": "서울특별시",
+   "sigungu": "중구",
+   "umd": "황학동",
+   "closed": false,
+   "rent": false,
+   "notes": [],
+   "types": [
+    {
+     "ty": "039.6950 ",
+     "area": 39.695,
+     "price": 74826,
+     "cmp": {
+      "method": "v2c",
+      "per": 1929.8982408770275,
+      "market": 76607,
+      "gain": 1781,
+      "rate": 0.023801887044610164,
+      "scope": "분양가 × 예상 웃돈 +2.4%(주변 시세 ÷ 분양가 -5%)",
+      "range": [
+       71072,
+       79067
+      ],
+      "gap": -0.052784759152908554,
+      "v1": {
+       "scope": "같은 시·군·구, 5년 이내 단지",
+       "market": 70979,
+       "rate": -0.0514126105899019
+      },
+      "trend": null
+     },
+     "gen": 10,
+     "total": 10,
+     "first": 0,
+     "supply": 0.0,
+     "jeonse": {
+      "deposit": 55689,
+      "n": 7,
+      "scope": "같은 시·군·구"
+     }
+    }
+   ],
+   "notice": {
+    "read": true,
+    "fetch_error": "",
+    "box": {
+     "재당첨제한": "없음 최초",
+     "전매제한": "최초당첨자발표일(2025.05.12.)로부터 3년 무순위(사후)",
+     "거주의무기간": "없음",
+     "분양가상한제": "미적용"
+    },
+    "resale_months": null,
+    "resale_fallback_months": 6,
+    "residence_months": 0,
+    "movein_months": 18,
+    "deposit": 0.1,
+    "deposit_found": [
+     "10"
+    ],
+    "mid_interest": null,
+    "mid_loan": false,
+    "regulated": false,
+    "region_text": "",
+    "pdf_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4"
    }
   },
   {
@@ -5999,7 +7570,7 @@
      "supply": 69.867,
      "jeonse": {
       "deposit": 43821,
-      "n": 104,
+      "n": 105,
       "scope": "같은 시·군·구"
      }
     },
@@ -6129,7 +7700,7 @@
      "supply": 70.6039,
      "jeonse": {
       "deposit": 44283,
-      "n": 104,
+      "n": 105,
       "scope": "같은 시·군·구"
      }
     }
@@ -6198,7 +7769,7 @@
    "sido": "경기도",
    "sigungu": "평택시",
    "umd": "",
-   "closed": false,
+   "closed": true,
    "rent": false,
    "notes": [],
    "types": [
@@ -6230,8 +7801,8 @@
      "first": 0,
      "supply": 111.0872,
      "jeonse": {
-      "deposit": 29995,
-      "n": 435,
+      "deposit": 29994,
+      "n": 442,
       "scope": "같은 시·군·구"
      }
     }
@@ -6320,7 +7891,7 @@
    "sido": "서울특별시",
    "sigungu": "영등포구",
    "umd": "문래동3가",
-   "closed": false,
+   "closed": true,
    "rent": false,
    "notes": [],
    "types": [
@@ -6493,7 +8064,7 @@
    "sido": "부산광역시",
    "sigungu": "남구",
    "umd": "문현동",
-   "closed": false,
+   "closed": true,
    "rent": false,
    "notes": [],
    "types": [
@@ -6601,7 +8172,7 @@
    "sido": "부산광역시",
    "sigungu": "동구",
    "umd": "초량3동",
-   "closed": false,
+   "closed": true,
    "rent": false,
    "notes": [],
    "types": [
@@ -6709,7 +8280,7 @@
    "sido": "경기도",
    "sigungu": "안산시 상록구",
    "umd": "성포동",
-   "closed": false,
+   "closed": true,
    "rent": false,
    "notes": [],
    "types": [
@@ -6864,8 +8435,8 @@
      "first": 0,
      "supply": 0.0,
      "jeonse": {
-      "deposit": 45481,
-      "n": 58,
+      "deposit": 44888,
+      "n": 59,
       "scope": "같은 시·군·구"
      }
     },
@@ -6897,8 +8468,8 @@
      "first": 0,
      "supply": 0.0,
      "jeonse": {
-      "deposit": 45603,
-      "n": 58,
+      "deposit": 45008,
+      "n": 59,
       "scope": "같은 시·군·구"
      }
     },
@@ -6930,8 +8501,8 @@
      "first": 0,
      "supply": 0.0,
      "jeonse": {
-      "deposit": 62318,
-      "n": 26,
+      "deposit": 61803,
+      "n": 27,
       "scope": "같은 시·군·구"
      }
     }
